@@ -1,0 +1,50 @@
+# ==============================================================================
+# ✒ Metadata
+#     - Title: MONOLITH Manifest (digiSpace Edition - v1.0)
+#     - File Name: catalog.toml
+#     - Relative Path: catalog.toml
+#     - Artifact Type: config
+#     - Version: 1.0.0
+#     - Date: 11/29/2026
+#     - Update: Sunday, November 29, 2026
+#     - Author: Dennis 'dendogg' Smaltz
+#     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
+#     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
+#
+# ✒ Changelog:
+#     - 1.0.0 (11/29/2026) [dendogg + Anthropic - Claude Opus 5.5] — First
+#       version, written by hand from the code-project template (TR-7) when
+#       wave 4a moved monolith out of OneDrive to C:\dev\projects (row 4A-02),
+#       copied whole with its repository.
+#
+# ✒ Description:
+#     The catalog manifest of monolith: what it is, how it is classified and
+#     who owns it, read by catalog doctor and catalog build.
+#
+# ✒ Key Features:
+#     - The nine fields every manifest needs (MF-1)
+#     - No version_from: no file the catalog can read carries the project's own version (MF-2)
+#     - Tags for catalog find and the index
+#
+# ✒ Usage Instructions:
+#     py -3.14 -B <tools>\catalog\catalog.py validate <this folder>
+#
+# ✒ Other Important Information:
+#     - Dependencies: catalog\schema\catalog.schema.json in the tools
+#     - Compatible platforms: any TOML 1.0 reader
+# ==============================================================================
+
+# Never write what tooling can read: no version, path, dates or consumers (MF-2).
+
+schema = 1
+id = "monolith"
+name = "MONOLITH"
+kind = "project"
+subkind = "code"
+summary = "A playable 3D chess game and a chess analysis instrument on one board, in the browser, played against Stockfish or a friend, with the engine's analysis drawn into the scene."
+lifecycle = "active"
+confidentiality = "public"          # the GitHub repository is public and serves GitHub Pages
+protection = "PC-2"                 # source that is still changing (CL-2)
+owner = "dendogg"
+
+tags = ["web", "chess", "3d", "game"]
