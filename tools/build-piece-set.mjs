@@ -4,14 +4,16 @@
     - File Name: build-piece-set.mjs
     - Relative Path: tools/build-piece-set.mjs
     - Artifact Type: javascript
-    - Version: 1.1.0
-    - Date: 10/24/2026
-    - Update: Saturday, October 24, 2026
+    - Version: 1.1.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The header
+      entries it writes name the owner as the owner.
     - 1.1.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — For
       Dennis's reworked drawing (chess-pieces.svg 1.3.0), which regroups the
       board: a piece is found by its kind wherever it stands (his kings now
@@ -186,7 +188,7 @@ let date = `${pad(today.getMonth() + 1)}/${pad(today.getDate())}/${today.getFull
 let long = today.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
 const wrap = (text, first = '    - ', rest = '      ') => { const out = []; let line = first; for (const w of text.split(' ')) { if ((line + w).length > 76 && line.trim()) { out.push(line.trimEnd()); line = rest; } line += w + ' '; } out.push(line.trimEnd()); return out.join('\n'); };
 let fileVersion = '1.0.0';
-let entries = wrap(`1.0.0 (${date}) [dendogg + Anthropic - Claude Opus 5.5] — First release: Dennis's house piece set, which he finished drawing and asked to see in the Position tab, as the board diagrams' pieces.`);
+let entries = wrap(`1.0.0 (${date}) [dendogg + Anthropic - Claude Opus 5.5] — First release: the owner's house piece set, which he finished drawing and asked to see in the Position tab, as the board diagrams' pieces.`);
 if (fs.existsSync(OUT)) {
   const prev = fs.readFileSync(OUT, 'utf8');
   const pv = (/- Version: (\S+)/.exec(prev) || [])[1], ps = (/sha256: "([0-9a-f]+)"/.exec(prev) || [])[1];
@@ -197,7 +199,7 @@ if (fs.existsSync(OUT)) {
       const [M, m] = pv.split('.').map(Number); fileVersion = `${M}.${m + 1}.0`;
       const all = pe.split(/\n(?=    - \d)/).filter(e => /^    - \d/.test(e)).map(e => e.replace(/\n    Earlier entries:[^\n]*$/, ''));
       const kept = all.slice(0, 2), dropped = all.slice(2), earlier = /\n    Earlier entries:/.test(pe);
-      entries = [wrap(`${fileVersion} (${date}) [dendogg] — Rebuilt from chess-pieces.svg ${version}, Dennis's latest drawing.`), ...kept].join('\n')
+      entries = [wrap(`${fileVersion} (${date}) [dendogg] — Rebuilt from chess-pieces.svg ${version}, the owner's latest drawing.`), ...kept].join('\n')
         + (dropped.length || earlier ? '\n    Earlier entries: see CHANGELOG.md (moved entries)' : '');
       // the header keeps three entries; what rolls out belongs in CHANGELOG.md, word for word
       if (dropped.length) console.warn(`move to CHANGELOG.md, under js/data/piece-set.js:\n${dropped.join('\n')}`);

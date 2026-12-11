@@ -4,14 +4,17 @@
     - File Name: README.md
     - Relative Path: README.md
     - Artifact Type: docs
-    - Version: 1.9.0
-    - Date: 10/31/2026
-    - Update: Saturday, October 31, 2026
+    - Version: 1.9.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.9.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — Credits and
+      licences give the author's handle and leave the copyright holder's name
+      to LICENSE.
     - 1.9.0 (10/31/2026) [dendogg + Anthropic - Claude Opus 5.5] — 2.19.0:
       no screenshots until new ones are taken; every kind of engine help
       marks a friend game's move; the draw's wait is kept; the loading
@@ -349,10 +352,10 @@ blender --background --python tools/build-piece-models.py -- assets/models
 
 ## Credits and licences
 
-- Design, direction, the house piece set, the MONOLITH plates and the Blender pillars: Dennis
-  'dendogg' Smaltz, digiSpace Research Studio. Built with Anthropic's Claude.
+- Design, direction, the house piece set, the MONOLITH plates and the Blender pillars: dendogg,
+  digiSpace Research Studio. Built with Anthropic's Claude.
 - MONOLITH's own code, art and documents are released under the [MIT License](LICENSE),
-  copyright 2026 Dennis 'dendogg' Smaltz. Use them, change them and share them as you like; keep the
+  copyright 2026 the author named in it. Use them, change them and share them as you like; keep the
   copyright notice and the licence with any copy. They come as they are, with no warranty, and the
   author is not liable for what they do. The licence covers this project's own files only: the
   Stockfish engine keeps its GPL-3.0, below.

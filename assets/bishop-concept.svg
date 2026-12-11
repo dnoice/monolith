@@ -5,14 +5,16 @@
     - File Name: bishop-concept.svg
     - Relative Path: assets/bishop-concept.svg
     - Artifact Type: illustration
-    - Version: 1.0.0
-    - Date: 11/07/2026
-    - Update: Saturday, November 7, 2026
+    - Version: 1.0.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      description and the source note name the owner as the owner.
     - 1.0.0 (11/07/2026) [dendogg + Anthropic - Claude Opus 5.5] — First
       version, drawn when Dennis asked for the rest of the tall set after
       his castle and pawn: the bishop in the castle's grammar, on its
@@ -20,7 +22,7 @@
 
 ✒ Description:
     The bishop of the tall MONOLITH concept set, drawn to stand beside
-    Dennis's castle-concept.svg: a pen-nib mitre of two petals joined at the
+    the owner's castle-concept.svg: a pen-nib mitre of two petals joined at the
     tip, a see-through slot above a glass orb belted in gold, and a gold staff
     running down a tapered body to a disc, on the castle's two-tier plinth
     with its glowing door. Same 10 px black outline, palette, scale and
@@ -40,7 +42,7 @@
       cell, even-odd) under gradient cells that sit in its holes, 10 px
       between every cell, as in the castle
     - One flat layer: groups only, no Inkscape layers; every colour from the
-      palette lifted from Dennis's pawn, castle and knight pillar
+      palette lifted from the owner's pawn, castle and knight pillar
 
 ✒ Id Convention:
     component-subcomponent-panel: <piece>-<part>-<subpart>, nested groups for
@@ -55,7 +57,7 @@
       plinth
     - Part of the tall set for Inkscape and Blender; the 2D board set is a
       separate cut
-    - Seeded by assets/generator/build_piece_concepts.py. Once Dennis takes
+    - Seeded by assets/generator/build_piece_concepts.py. Once the owner takes
       the drawing over in Inkscape this SVG is the source of record, and the
       generator will not overwrite it unless told to with its force flag
     - XML note: an SVG header cannot carry the standard's closing dash rule,
@@ -235,7 +237,7 @@
       <cc:Work
          rdf:about="">
         <dc:title>Bishop Concept (MONOLITH Edition - v1.0)</dc:title>
-        <dc:date>2026-11-07</dc:date>
+        <dc:date>2026-12-10</dc:date>
         <dc:creator>
           <cc:Agent>
             <dc:title>Dennis 'dendogg' Smaltz</dc:title>
@@ -252,7 +254,7 @@
           </cc:Agent>
         </dc:rights>
         <dc:language>en</dc:language>
-        <dc:description>The bishop of the tall MONOLITH concept set, drawn to stand beside Dennis's castle-concept.svg: a pen-nib mitre of two petals joined at the tip, a see-through slot above a glass orb belted in gold, and a gold staff running down a tapered body to a disc, on the castle's two-tier plinth with its glowing door. Same 10 px black outline, palette, scale and baseline as the castle.</dc:description>
+        <dc:description>The bishop of the tall MONOLITH concept set, drawn to stand beside the owner's castle-concept.svg: a pen-nib mitre of two petals joined at the tip, a see-through slot above a glass orb belted in gold, and a gold staff running down a tapered body to a disc, on the castle's two-tier plinth with its glowing door. Same 10 px black outline, palette, scale and baseline as the castle.</dc:description>
         <dc:subject>
           <rdf:Bag>
             <rdf:li>chess</rdf:li>

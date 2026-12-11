@@ -6,15 +6,17 @@
     - File Name: build_mockups.py
     - Relative Path: assets/generator/build_mockups.py
     - Artifact Type: python
-    - Version: 2.0.3
-    - Date: 10/31/2026
-    - Update: Saturday, October 31, 2026
+    - Version: 2.0.4
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Fable 5.1; Anthropic - Claude
       Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 2.0.4 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      descriptions it writes name the owner as the owner.
     - 2.0.3 (10/31/2026) [dendogg + Anthropic - Claude Opus 5.5] — Writes
       the headers the screens now carry, so a rebuild no longer rolls them
       back. hero-01, loading-02, loading-03, loading-04, splash-01 and
@@ -139,11 +141,11 @@ EASE_OVER = "cubic-bezier(0.34, 1.46, 0.64, 1)"
 LOADING_01 = "loading-01-rising-columns-generated"
 
 SET_CHANGELOG = ["2.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — Rebuilt on the "
-                 "official 4 x 4 Conical M Dennis chose (monolith-logo.svg and "
+                 "official 4 x 4 Conical M the owner chose (monolith-logo.svg and "
                  "monolith-emblem.svg).",
                  "1.0.0 (10/24/2026) [dendogg + Anthropic - Claude Fable 5.1] — First version, on "
                  "the logo concepts that the Conical M replaced."]
-RENAMED = ("the mark is called the MONOLITH M and is built by monolith_m.py: at Dennis's request "
+RENAMED = ("the mark is called the MONOLITH M and is built by monolith_m.py: at the owner's request "
            "the brand files dropped \"conical\" from their names while the logo is still being "
            "decided")
 # The screens on the set's version lost their stale C2PA manifests on 10/31/2026 and carry this entry.
@@ -355,7 +357,7 @@ def build_loading_01(pal, suffix=""):
          changelog=[f"2.0.2 (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5] — "
                     f"{RENAMED[0].upper()}{RENAMED[1:]}.",
                     "2.0.1 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — Written under "
-                    "this name after Dennis saved his own design ideas over "
+                    "this name after the owner saved his own design ideas over "
                     "loading-01-rising-columns.svg, which is his design file now; the screen is "
                     "unchanged.", *SET_CHANGELOG],
          title=f"MONOLITH Loading Screen 01 Rising Columns ({pal['label']})",

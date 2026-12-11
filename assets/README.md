@@ -1,17 +1,20 @@
 <!--
 ✒ Metadata
-    - Title: Assets Guide (MONOLITH Edition - v1.0)
+    - Title: Assets Guide (MONOLITH Edition - v1.1)
     - File Name: README.md
     - Relative Path: assets/README.md
     - Artifact Type: docs
-    - Version: 1.1.0
-    - Date: 11/07/2026
-    - Update: Saturday, November 7, 2026
+    - Version: 1.1.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The tall
+      concept set's rows and notes name the owner as the owner; the title's
+      version is in step again.
     - 1.1.0 (11/07/2026) [dendogg + Anthropic - Claude Opus 5.5] — Rows
       for the tall concept set Dennis is drawing for Inkscape and Blender:
       his castle-concept.svg, and the bishop, queen and king drawn at his
@@ -45,7 +48,7 @@
       Inkscape, the generators write everything else
     - The paths the app reads, which stay where they are
     - The build, relabel, render and audit commands
-    - The tall concept set: which pieces are Dennis's drawings and which
+    - The tall concept set: which pieces are the owner's drawings and which
       were seeded by a generator and then handed over
 
 ✒ Other Important Information:
@@ -66,11 +69,11 @@ them, and nothing they write is edited by hand.
 ## Layout
 
 | Path | Kind | What it is |
-|---|---|---|
+| --- | --- | --- |
 | `monolith-logo.svg` | generated | **The official logo**: the MONOLITH M tiled 4 × 4, slate tiles, black mortar, no pieces. The page does not read it: since 2.18.0 the app bar draws the emblem, below, as the M of its wordmark, and `tools/build-emblem.mjs` ignores a logo path given to it. |
 | `monolith-emblem.svg` | generated | **The official emblem**: the same mark with the quartet of twelve pieces. The page's loading screen and the M of the app bar's wordmark are drawn from this file (`tools/build-emblem.mjs` writes it into `index.html` once, as a hidden drawing both use), so its path and id scheme stay put. |
 | `chess-pieces.svg` | source | The house piece set on a full board. Every piece in every mark and mock-up is stamped from it verbatim; `tools/build-piece-set.mjs` builds the board diagrams' pieces from it. Shared with ChessWorkstation, whose copy holds the same drawing. |
-| `castle-concept.svg` | source | Dennis's castle for the tall concept set, the stone-and-gold set drawn in Inkscape and carried into Blender: every face a gradient cell, one 10 px black outline compound running between them, a two-tier plinth with a glowing door. The other concept pieces are measured against it. |
+| `castle-concept.svg` | source | The owner's castle for the tall concept set, the stone-and-gold set drawn in Inkscape and carried into Blender: every face a gradient cell, one 10 px black outline compound running between them, a two-tier plinth with a glowing door. The other concept pieces are measured against it. |
 | `bishop-concept.svg` | source | The tall set's bishop: a pen-nib mitre with a see-through slot over a gold-belted orb, a staff down a tapered body, on the castle's plinth at its scale and baseline. Seeded by `generator/build_piece_concepts.py` (see Conventions). |
 | `queen-concept.svg` | source | The tall set's queen: a crowned head in a rayed halo over a wrapped robe whose pleats are fluted like the knight's pillar, on the castle's plinth. Seeded by `generator/build_piece_concepts.py`. |
 | `king-concept.svg` | source | The tall set's king: a crenellated crown and spire in a barred halo over an art-deco block holding a ringed orb and a glowing channel down into the plinth's door. Seeded by `generator/build_piece_concepts.py`. |
@@ -91,7 +94,7 @@ them, and nothing they write is edited by hand.
 ## The generators
 
 | File | What it does |
-|---|---|
+| --- | --- |
 | `generator/monolith_m.py` | The system: the letter, the tiling, the skins, the layouts. Writes the official logo and emblem, the variants and the generated kit. |
 | `generator/build_mockups.py` | Writes every mock-up from the official marks, the meter and the piece set. |
 | `generator/mono_assets.py` | The loader every generator reads through: the piece set, the meter, and `load_monolith_m()`, `load_logo()`, `load_emblem()` for the tiled M; the palettes. |
@@ -99,7 +102,7 @@ them, and nothing they write is edited by hand.
 | `generator/relabel_sources.py` | Gives every element of a hand-drawn source a descriptive id without touching a node; run it after an Inkscape pass on the kit or the meter. |
 | `generator/render_review.py` | Renders the review PNGs and GIFs with headless Chromium. |
 | `generator/audit_assets.py` | Checks every SVG, document and script in this folder: headers, titles, an id on every element, no generator defaults, live internal references, stock namedview, and no `assets/...` path that points at a missing file. |
-| `generator/build_piece_concepts.py` | Draws the bishop, queen and king of the tall concept set in the castle's grammar (cells, a 10 px outline compound, the castle's plinth, Dennis's palette) and seeds their SVGs. It refuses to overwrite one that exists unless given `--force`, and it is not a `build_all.py` step. |
+| `generator/build_piece_concepts.py` | Draws the bishop, queen and king of the tall concept set in the castle's grammar (cells, a 10 px outline compound, the castle's plinth, the owner's palette) and seeds their SVGs. It refuses to overwrite one that exists unless given `--force`, and it is not a `build_all.py` step. |
 | `generator/build_all.py` | Runs the generators in order and then the audit. |
 
 ## Commands
@@ -126,7 +129,7 @@ logo is no longer read, so a change to it alone needs no build.
   face's wood, so nothing depends on that file's ids.
 - The concept pieces are the one exception to the rule below:
   `build_piece_concepts.py` seeds `bishop-concept.svg`, `queen-concept.svg` and
-  `king-concept.svg` once, and from then on they are Dennis's hand-drawn
+  `king-concept.svg` once, and from then on they are the owner's hand-drawn
   sources, worked in Inkscape like `castle-concept.svg`.
 - A generated file is never edited by hand: change the generator or its
   parameters and rebuild.

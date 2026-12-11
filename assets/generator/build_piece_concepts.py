@@ -6,14 +6,17 @@
     - File Name: build_piece_concepts.py
     - Relative Path: assets/generator/build_piece_concepts.py
     - Artifact Type: python
-    - Version: 1.0.0
-    - Date: 11/07/2026
-    - Update: Saturday, November 7, 2026
+    - Version: 1.0.1
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
+      descriptions, notes, messages and first entry it writes name the owner as
+      the owner, as do its header and palette comment.
     - 1.0.0 (11/07/2026) [dendogg + Anthropic - Claude Opus 5.5] — First
       version, written when Dennis asked for the rest of the tall concept
       set after drawing the castle and the pawn himself: it draws the
@@ -23,7 +26,7 @@
 ✒ Description:
     Draws the bishop, queen and king of the tall MONOLITH concept set (the
     one that is drawn in Inkscape and carried into Blender) in the grammar
-    of Dennis's assets/castle-concept.svg: every face of the piece is its
+    of the owner's assets/castle-concept.svg: every face of the piece is its
     own gradient-filled cell, and one black outline compound, the
     silhouette minus every cell, runs a 10 px line between all of them. The
     pieces are measured off assets/models/chess-pieces-refrence-image.png
@@ -44,7 +47,7 @@
       suffixes (left/right, upper/lower, inner/outer, 01..NN)
     - Fluted panels (the queen's chiton) are cut into flutes and thin
       dividers with no black gap, in the knight pillar's gradients
-    - Every colour comes from the stop sets of Dennis's own pawn, castle
+    - Every colour comes from the stop sets of the owner's own pawn, castle
       and knight pillar, one gradient per meaning, placed per element by
       href
     - The plinth module is measured off the castle: lower tier cell 156,
@@ -66,7 +69,7 @@
     - Dependencies: Python 3.10+, skia-pathops (exact curve booleans and
       offsets; shapely only works on polylines), shapely, and mono_svg.py
       from this folder for the house document layers
-    - Ownership: this script seeds the three concept SVGs. Once Dennis
+    - Ownership: this script seeds the three concept SVGs. Once the owner
       takes a drawing over in Inkscape the SVG is the source of record, so
       the script refuses to overwrite an existing file unless --force is
       given; it is not one of build_all.py's steps
@@ -407,7 +410,7 @@ def path_d(p: Path) -> str:
 
 
 # ===========================================================================
-# Palette: Dennis's own stop sets, one gradient per meaning
+# Palette: The owner's own stop sets, one gradient per meaning
 # ===========================================================================
 
 PALETTE = {
@@ -854,7 +857,7 @@ def king() -> Piece:
 DOCS = {
     "bishop": dict(
         description=(
-            "The bishop of the tall MONOLITH concept set, drawn to stand beside Dennis's "
+            "The bishop of the tall MONOLITH concept set, drawn to stand beside the owner's "
             "castle-concept.svg: a pen-nib mitre of two petals joined at the tip, a see-through "
             "slot above a glass orb belted in gold, and a gold staff running down a tapered body "
             "to a disc, on the castle's two-tier plinth with its glowing door. Same 10 px black "
@@ -871,7 +874,7 @@ DOCS = {
         keywords=["chess", "bishop", "MONOLITH", "concept set", "art deco", "mitre", "orb", "plinth"]),
     "queen": dict(
         description=(
-            "The queen of the tall MONOLITH concept set, drawn to stand beside Dennis's "
+            "The queen of the tall MONOLITH concept set, drawn to stand beside the owner's "
             "castle-concept.svg: a serene head under a stone diadem with gold points, a gold halo "
             "crossed by seven sun rays, and a wrapped robe whose sash, drape and fold fall over a "
             "fluted chiton cut like the knight's pillar, on the castle's two-tier plinth."),
@@ -887,7 +890,7 @@ DOCS = {
         keywords=["chess", "queen", "MONOLITH", "concept set", "art deco", "halo", "crown", "robe"]),
     "king": dict(
         description=(
-            "The king of the tall MONOLITH concept set, drawn to stand beside Dennis's "
+            "The king of the tall MONOLITH concept set, drawn to stand beside the owner's "
             "castle-concept.svg: a stern head with long hair under a crenellated crown and spire, "
             "a gold halo with its horizon bar, and an art-deco block whose arched niche holds a "
             "ringed glass orb above a glowing channel that runs down into the plinth's door."),
@@ -985,7 +988,7 @@ def build_document(pc: Piece) -> str:
             "Construction: one black outline compound (the silhouette minus every cell, even-odd) "
             "under gradient cells that sit in its holes, 10 px between every cell, as in the castle",
             "One flat layer: groups only, no Inkscape layers; every colour from the palette "
-            "lifted from Dennis's pawn, castle and knight pillar",
+            "lifted from the owner's pawn, castle and knight pillar",
         ],
         other_info=[
             "Measured off assets/models/chess-pieces-refrence-image.png at 3.85 px per reference "
@@ -993,11 +996,11 @@ def build_document(pc: Piece) -> str:
             "Part of the tall set for Inkscape and Blender; the 2D board set is a separate cut",
         ],
         keywords=meta["keywords"], width=W, height=H,
-        changelog=[f"{VERSION} ({DATE_MDY}) [dendogg + {AI_ACK}] — First version, drawn when Dennis "
+        changelog=[f"{VERSION} ({DATE_MDY}) [dendogg + {AI_ACK}] — First version, drawn when the owner "
                    f"asked for the rest of the tall set after his castle and pawn: the {pc.name} "
                    "in the castle's grammar, on its plinth, at its scale."],
         id_convention=ID_CONVENTION,
-        source_note=("Seeded by assets/generator/build_piece_concepts.py. Once Dennis takes the "
+        source_note=("Seeded by assets/generator/build_piece_concepts.py. Once the owner takes the "
                      "drawing over in Inkscape this SVG is the source of record, and the generator "
                      "will not overwrite it unless told to with its force flag"))
 
@@ -1012,7 +1015,7 @@ def main():
     for name in a.only or ["bishop", "queen", "king"]:
         dest = os.path.join(a.out, f"{name}-concept.svg")
         if os.path.exists(dest) and not a.force:
-            print(f"skip   {dest} (exists; it is Dennis's now, pass --force to overwrite)")
+            print(f"skip   {dest} (exists; it is the owner's now, pass --force to overwrite)")
             continue
         doc = build_document(globals()[name]())
         with open(dest, "w", encoding="utf-8", newline="\n") as fh:

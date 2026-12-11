@@ -4,14 +4,16 @@
     - File Name: MANIFEST.md
     - Relative Path: assets/models/MANIFEST.md
     - Artifact Type: docs
-    - Version: 1.4.2
-    - Date: 11/18/2026
-    - Update: Wednesday, November 18, 2026
+    - Version: 1.4.3
+    - Date: 12/10/2026
+    - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
     - A.I. Acknowledgement: Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.4.3 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The rows
+      and the build note name no local Blender job or folder.
     - 1.4.2 (11/18/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
       Halo's .glb is now exported from column-halo-dendogg-scratchpad.blend,
       Dennis's rework of the Halo: its row and its solid-geometry figures
@@ -104,9 +106,8 @@
     - Dependencies: none; this file is documentation.
     - Compatible platforms: any Markdown renderer; the .blend files open in
       Blender 4.2 or newer (saved by 5.2.2 LTS).
-    - The models are built in the Blender workspace, job 2026-011
-      (projects/blender/collab/designs/2026-011_wizards-chess-monoliths/),
-      whose 03-source/monoliths_build.py writes them to its 05-delivery/
+    - The models are built in a separate Blender workspace, whose
+      03-source/monoliths_build.py writes them to its 05-delivery/
       and copies them here. A rebuild never replaces a file here that was
       changed after it was delivered; it lists it as kept instead.
       The script's default copy target is still the project's old
@@ -132,28 +133,28 @@ no longer from the script's `column-halo.blend`.
 
 | File | Kind | Origin | License | Notes |
 | ---- | ---- | ------ | ------- | ----- |
-| `monolith-stele.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `monolith-stele.blend`'s exporter | own work | MONOLITH's centre slot, `01-centre`. 3.4 × 10.4 × 1.16, 1,720 triangles, 38,104 bytes. SHA-256 `5e05d065b27add65f4b4c999fd9cd56c4fa8f9815ceb07919ebee9906c2fe1ac` |
-| `monolith-stele.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The stele alone, cuts and bevels live; exports the .glb above. 101,192 bytes. SHA-256 `eb7109649b35f3f9a94dbb08da7d65c44ac81df181f4871ef13a270539147260` |
-| `monolith-rift.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `monolith-rift.blend`'s exporter | own work | The left slot, `02-left`. 2.6 × 8.6 × 0.90, 716 triangles, 16,428 bytes. SHA-256 `db6619fa4d42fc4fbdf035a8f3fbcfeabc7103c43c5624d2b9b2435a3194c01e` |
-| `monolith-rift.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The rift alone; exports the .glb above. 99,744 bytes. SHA-256 `d1a843ad5bed113fc7e5528d2fa569cff95f1d4a2d6524305b3be1c09ef77450` |
-| `monolith-spire.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `monolith-spire.blend`'s exporter | own work | The right slot, `03-right`. 2.8 × 9.4 × 0.95, 1,144 triangles, 24,452 bytes. SHA-256 `5ee1f3039e803ff2968195c4f5dac6f9a556c5b1cf2dda94da3a36647c222e4e` |
-| `monolith-spire.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The spire alone; exports the .glb above. 98,726 bytes. SHA-256 `3c4f98ea2d92a1f2bbb13897754b21a3b05802d169bf3acd9e2a64734003fd76` |
-| `column-doric.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `column-doric.blend`'s exporter | own work | Classic, for any slot (see Columns in the side slots). 3.4 × 10.4, 4,316 triangles, 95,104 bytes. SHA-256 `7faff9f395b05a8b9d43a25400c4a5699d45b699e6975bb69c31375b0f9e2ad9` |
-| `column-doric.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The Doric column alone; exports the .glb above. 121,710 bytes. SHA-256 `ea64c72412df8d3c79958f722bca29f0c3358c3502fcde245c33cedb6d39bf52` |
-| `column-tuscan.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `column-tuscan.blend`'s exporter | own work | Classic. 3.4 × 10.4, 3,890 triangles, 72,572 bytes. SHA-256 `92b428f0eedaecb3d679d0ec41d009de3ae87a773a01677760d214c8061fab80` |
-| `column-tuscan.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The Tuscan column alone; exports the .glb above. 116,574 bytes. SHA-256 `6f890f8a482c81b1b4e1ce9e1edd0c99dd8df1d6009e97885f1856421e9f9204` |
+| `monolith-stele.glb` | export | generated: `monoliths_build.py` 1.2.0, through `monolith-stele.blend`'s exporter | own work | MONOLITH's centre slot, `01-centre`. 3.4 × 10.4 × 1.16, 1,720 triangles, 38,104 bytes. SHA-256 `5e05d065b27add65f4b4c999fd9cd56c4fa8f9815ceb07919ebee9906c2fe1ac` |
+| `monolith-stele.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The stele alone, cuts and bevels live; exports the .glb above. 101,192 bytes. SHA-256 `eb7109649b35f3f9a94dbb08da7d65c44ac81df181f4871ef13a270539147260` |
+| `monolith-rift.glb` | export | generated: `monoliths_build.py` 1.2.0, through `monolith-rift.blend`'s exporter | own work | The left slot, `02-left`. 2.6 × 8.6 × 0.90, 716 triangles, 16,428 bytes. SHA-256 `db6619fa4d42fc4fbdf035a8f3fbcfeabc7103c43c5624d2b9b2435a3194c01e` |
+| `monolith-rift.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The rift alone; exports the .glb above. 99,744 bytes. SHA-256 `d1a843ad5bed113fc7e5528d2fa569cff95f1d4a2d6524305b3be1c09ef77450` |
+| `monolith-spire.glb` | export | generated: `monoliths_build.py` 1.2.0, through `monolith-spire.blend`'s exporter | own work | The right slot, `03-right`. 2.8 × 9.4 × 0.95, 1,144 triangles, 24,452 bytes. SHA-256 `5ee1f3039e803ff2968195c4f5dac6f9a556c5b1cf2dda94da3a36647c222e4e` |
+| `monolith-spire.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The spire alone; exports the .glb above. 98,726 bytes. SHA-256 `3c4f98ea2d92a1f2bbb13897754b21a3b05802d169bf3acd9e2a64734003fd76` |
+| `column-doric.glb` | export | generated: `monoliths_build.py` 1.2.0, through `column-doric.blend`'s exporter | own work | Classic, for any slot (see Columns in the side slots). 3.4 × 10.4, 4,316 triangles, 95,104 bytes. SHA-256 `7faff9f395b05a8b9d43a25400c4a5699d45b699e6975bb69c31375b0f9e2ad9` |
+| `column-doric.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The Doric column alone; exports the .glb above. 121,710 bytes. SHA-256 `ea64c72412df8d3c79958f722bca29f0c3358c3502fcde245c33cedb6d39bf52` |
+| `column-tuscan.glb` | export | generated: `monoliths_build.py` 1.2.0, through `column-tuscan.blend`'s exporter | own work | Classic. 3.4 × 10.4, 3,890 triangles, 72,572 bytes. SHA-256 `92b428f0eedaecb3d679d0ec41d009de3ae87a773a01677760d214c8061fab80` |
+| `column-tuscan.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The Tuscan column alone; exports the .glb above. 116,574 bytes. SHA-256 `6f890f8a482c81b1b4e1ce9e1edd0c99dd8df1d6009e97885f1856421e9f9204` |
 | `column-halo.glb` | export | own work, through `column-halo-dendogg-scratchpad.blend`'s exporter (10/31/2026, glTF I/O 5.2.40) | own work | Modern. 3.24 × 10.32 (10.316 tall, 0.084 under the 10.4 the columns are built to; see Columns in the side slots), 3,670 triangles, 106,124 bytes. Three meshes and no root node (see Loading them). Measured 11/18/2026: triangles and size by the build script's `audit_mesh()` from the scratchpad, matching the file's own accessors. SHA-256 `b98f33d358512df4a21f563885adca2be68583c25cd86dcfa7f768cdccfe301d` |
-| `column-halo.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The Halo column as the build script made it. Its exporter writes the earlier Halo (2,672 triangles, 65,460 bytes), not the .glb above: exporting from it replaces the game's Halo with that one. 107,678 bytes. SHA-256 `9f37cc53ea14224c05c30c9161fe7c31909aabf7176ba76334189f543ecb349f` |
+| `column-halo.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The Halo column as the build script made it. Its exporter writes the earlier Halo (2,672 triangles, 65,460 bytes), not the .glb above: exporting from it replaces the game's Halo with that one. 107,678 bytes. SHA-256 `9f37cc53ea14224c05c30c9161fe7c31909aabf7176ba76334189f543ecb349f` |
 | `column-halo-dendogg-scratchpad.blend` | blend | own work | own work | The Halo reworked by hand, and the source of `column-halo.glb`: the same three meshes and three materials, named as in `column-halo.blend`, the body now two closed drums and the band a closed ring, with live 0.05 bevels and, on the steel, Blender's Smooth by Angle (linked from its Essentials). No root empty: the meshes sit in the `column-halo` collection, whose glTF for MONOLITH exporter writes `column-halo.glb` beside the file in world space (Export at Collection Center off); `review` is empty. Run on a copy (11/18/2026, Blender 5.2.3), it writes the .glb above with the same nodes, meshes, materials and binary data, only the exporter's version (5.2.41) differing. No Windows user folder in it. 124,227 bytes. SHA-256 `6c8122a1a8e92dc07fe93994f629a565d14ba3a7ea9b93e9a166a181f36e9a32` |
-| `column-fin.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0, through `column-fin.blend`'s exporter | own work | Modern. 3.24 × 10.4, 2,820 triangles, 64,212 bytes. SHA-256 `13a0ef569966900c8ecbd523b4dbbc2ab8ed3208505701daf7e7da362fdeb0c5` |
-| `column-fin.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.2.0 | own work | The Fin column alone; exports the .glb above. 105,194 bytes. SHA-256 `ae055047f5474e8e03add807b1e868af897b51cd2980fb1d218f070b6c7df945` |
-| `column-solomonic.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.4.0, through `column-solomonic.blend`'s exporter | own work | Classic, one watertight mesh. 3.4 × 10.4, 5,312 triangles, 111,600 bytes. SHA-256 `b71e782e56ce42feed58abc4f6a0f664062ce392ac4d283e6a18d54af4bae82b` |
-| `column-solomonic.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.4.0 | own work | The Solomonic column alone, one fused mesh with a live bevel; exports the .glb above. 155,440 bytes. SHA-256 `9f56d3e162805bf8f96216d2043f1983f35c86b7447f0d31f9fc2fc181effec5` |
-| `column-prism.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.4.0, through `column-prism.blend`'s exporter | own work | Modern, one watertight mesh. 3.22 × 2.88 × 10.4, 1,460 triangles, 45,256 bytes. SHA-256 `316be9d914c710df70acf48f20785f67a219cd7d1fa92ad405d145b4a9fc7e42` |
-| `column-prism.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.4.0 | own work | The Prism column alone, one fused mesh with a live bevel; exports the .glb above. 109,699 bytes. SHA-256 `314892e453aa4b73ec060c41f44ff161c63b2e6fd490171a03ae3a3866d469d2` |
-| `column-rook.glb` | export | generated: Blender job 2026-011, `monoliths_build.py` 1.5.0, through `column-rook.blend`'s exporter | own work | The game's rook as a pillar, one watertight mesh. 3.4 × 10.4, 4,160 triangles, 86,088 bytes. SHA-256 `b89af77e95ef94e02cd4094e7f5344654a34344839f81c22f0fd243f140d5753` |
-| `column-rook.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.5.0 | own work | The Rook alone, one fused mesh with a live bevel; exports the .glb above. 137,662 bytes. SHA-256 `3b7db7524febd48c4b9e7b6014d4b4da37709dc9fd8c9d3f3b784c63c43efc17` |
-| `pillars.blend` | blend | generated: Blender job 2026-011, `monoliths_build.py` 1.5.0 | own work | All ten models side by side, 5 apart, and nothing else: no lights, cameras, floor, room or world. Each model's collection has its own exporter, which writes the same .glb as the model's own file; the Halo's, like `column-halo.blend`'s, writes the earlier Halo, not `column-halo.glb`. 252,469 bytes. SHA-256 `692f948fc175d4d46aa8356fac2336688a84a4e39962c1c78b5b98368d008252` |
+| `column-fin.glb` | export | generated: `monoliths_build.py` 1.2.0, through `column-fin.blend`'s exporter | own work | Modern. 3.24 × 10.4, 2,820 triangles, 64,212 bytes. SHA-256 `13a0ef569966900c8ecbd523b4dbbc2ab8ed3208505701daf7e7da362fdeb0c5` |
+| `column-fin.blend` | blend | generated: `monoliths_build.py` 1.2.0 | own work | The Fin column alone; exports the .glb above. 105,194 bytes. SHA-256 `ae055047f5474e8e03add807b1e868af897b51cd2980fb1d218f070b6c7df945` |
+| `column-solomonic.glb` | export | generated: `monoliths_build.py` 1.4.0, through `column-solomonic.blend`'s exporter | own work | Classic, one watertight mesh. 3.4 × 10.4, 5,312 triangles, 111,600 bytes. SHA-256 `b71e782e56ce42feed58abc4f6a0f664062ce392ac4d283e6a18d54af4bae82b` |
+| `column-solomonic.blend` | blend | generated: `monoliths_build.py` 1.4.0 | own work | The Solomonic column alone, one fused mesh with a live bevel; exports the .glb above. 155,440 bytes. SHA-256 `9f56d3e162805bf8f96216d2043f1983f35c86b7447f0d31f9fc2fc181effec5` |
+| `column-prism.glb` | export | generated: `monoliths_build.py` 1.4.0, through `column-prism.blend`'s exporter | own work | Modern, one watertight mesh. 3.22 × 2.88 × 10.4, 1,460 triangles, 45,256 bytes. SHA-256 `316be9d914c710df70acf48f20785f67a219cd7d1fa92ad405d145b4a9fc7e42` |
+| `column-prism.blend` | blend | generated: `monoliths_build.py` 1.4.0 | own work | The Prism column alone, one fused mesh with a live bevel; exports the .glb above. 109,699 bytes. SHA-256 `314892e453aa4b73ec060c41f44ff161c63b2e6fd490171a03ae3a3866d469d2` |
+| `column-rook.glb` | export | generated: `monoliths_build.py` 1.5.0, through `column-rook.blend`'s exporter | own work | The game's rook as a pillar, one watertight mesh. 3.4 × 10.4, 4,160 triangles, 86,088 bytes. SHA-256 `b89af77e95ef94e02cd4094e7f5344654a34344839f81c22f0fd243f140d5753` |
+| `column-rook.blend` | blend | generated: `monoliths_build.py` 1.5.0 | own work | The Rook alone, one fused mesh with a live bevel; exports the .glb above. 137,662 bytes. SHA-256 `3b7db7524febd48c4b9e7b6014d4b4da37709dc9fd8c9d3f3b784c63c43efc17` |
+| `pillars.blend` | blend | generated: `monoliths_build.py` 1.5.0 | own work | All ten models side by side, 5 apart, and nothing else: no lights, cameras, floor, room or world. Each model's collection has its own exporter, which writes the same .glb as the model's own file; the Halo's, like `column-halo.blend`'s, writes the earlier Halo, not `column-halo.glb`. 252,469 bytes. SHA-256 `692f948fc175d4d46aa8356fac2336688a84a4e39962c1c78b5b98368d008252` |
 | `piece-pawn.blend` | blend | generated: `tools/build-piece-models.py` 1.0.0, from `js/scene/board.js` | own work | The game's pawn, in marble and obsidian, with the review room; exports `piece-pawn-marble.glb` and `piece-pawn-obsidian.glb` when asked (none are kept here). 0.72 × 0.81, 6,640 triangles a wood. 103,903 bytes. SHA-256 `d09ea539a3ec74287bf87c17c4f173be76fabf053d2f56670da3779e72ae0753` |
 | `piece-pawn-dendogg-playground.blend` | blend | own work | own work | A playground for the pawn, laid out as `piece-pawn.blend`: the marble pawn only, its root empty and its body in `material-marble`, the body a mesh of 1,642 vertices with no modifier where `piece-pawn.blend`'s is an 85-point profile under the lathe; no obsidian and no review room. Its collection's exporter writes `piece-pawn-marble.glb` when asked, the name `piece-pawn.blend`'s marble exporter uses (none is kept here). The build script neither reads nor replaces it. No Windows user folder in it. 146,986 bytes. SHA-256 `af9a94a0ba19a5852f3584219b6311a0e93260f3a9364893e2c81e5ad196b70a` |
 | `piece-knight.blend` | blend | generated: `tools/build-piece-models.py` 1.0.0, from `js/scene/board.js` | own work | The game's knight, in marble and obsidian, with the review room; exports `piece-knight-marble.glb` and `piece-knight-obsidian.glb` when asked (none are kept here). 0.72 × 1.11 × 0.82, 4,300 triangles a wood. 105,649 bytes. SHA-256 `0a423307fe8f37d8436339e2d813df5a228349c3f92701fd3cdb3b3cbf18aa39` |
