@@ -13,7 +13,7 @@
 
 ✒ Changelog:
     - 1.1.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The tall
-      concept set's rows and notes name the owner as the owner; the title's
+      concept set's rows and notes carry no personal name; the title's
       version is in step again.
     - 1.1.0 (11/07/2026) [dendogg + Anthropic - Claude Opus 5.5] — Rows
       for the tall concept set Dennis is drawing for Inkscape and Blender:

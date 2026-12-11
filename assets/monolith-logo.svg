@@ -18,19 +18,17 @@
       read. From 2.17.0 tools/build-emblem.mjs wrote its board-logo group
       into the app bar; since 2.18.0 the app bar draws the emblem as the M
       of its wordmark.
-    - 1.0.2 (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5] — At the
-      owner's request the brand files dropped "conical" from their names
-      while the logo is still being decided; the letter is the MONOLITH M,
-      built by monolith_m.py and written up in MONOLITH_M_SYSTEM.md, and the
-      kit it was measured from is monolith-brand-kit.svg. The path and the
-      board-logo group stay put.
-    - 1.0.1 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner
-      asked for the logo in the web app's header: the page's app bar carries
-      it now, written in by tools/build-emblem.mjs, so its path and its
-      board-logo group stay put.
-    - 1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner
-      made the 4 x 4 Conical M the official logo; first build, from the
-      system.
+    - 1.0.2 (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5] — The brand
+      files dropped "conical" from their names while the logo is still being
+      decided; the letter is the MONOLITH M, built by monolith_m.py and
+      written up in MONOLITH_M_SYSTEM.md, and the kit it was measured from
+      is monolith-brand-kit.svg. The path and the board-logo group stay put.
+    - 1.0.1 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The logo
+      goes in the web app's header: the page's app bar carries it now,
+      written in by tools/build-emblem.mjs, so its path and its board-logo
+      group stay put.
+    - 1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The 4 x 4
+      Conical M is made the official logo; first build, from the system.
 
 ✒ Description:
     MONOLITH's official logo, chosen on 10/26/2026: the MONOLITH M cut into a

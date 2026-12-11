@@ -12,7 +12,7 @@
 #
 # ✒ Changelog:
 #     - 1.1.3 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The notes
-#       on the .blend files and archive/ name the owner as the owner.
+#       on the .blend files and archive/ carry no personal name.
 #     - 1.1.2 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
 #       pillar models moved to assets/models/, as Dennis asked; the rule for
 #       their .glb.json wrappers follows them.

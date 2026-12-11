@@ -14,16 +14,16 @@
 
 ✒ Changelog:
     - 1.2.1 (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5] — Renamed
-      from conical-monolith-brand-kit-generated.svg, beside his kit, now
-      monolith-brand-kit.svg: at the owner's request the brand files dropped
-      "conical" from their names while the logo is still being decided; the
-      letter is the MONOLITH M, built by monolith_m.py and written up in
+      from conical-monolith-brand-kit-generated.svg, beside the hand-built
+      kit, now monolith-brand-kit.svg: the brand files dropped "conical"
+      from their names while the logo is still being decided; the letter is
+      the MONOLITH M, built by monolith_m.py and written up in
       MONOLITH_M_SYSTEM.md.
     - 1.2.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
       construction panels' grid lines are invisible guide paths over the
-      outline, as the owner ruled for a template.
+      outline, as a template needs.
     - 1.1.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — Laid out
-      as the owner's kit (seven panels, construction row on top) with his
+      as the hand-built kit (seven panels, construction row on top) with its
       measured placements.
     - 1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Fable 5.1] — First
       generated kit.

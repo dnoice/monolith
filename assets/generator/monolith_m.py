@@ -6,7 +6,7 @@
     - File Name: monolith_m.py
     - Relative Path: assets/generator/monolith_m.py
     - Artifact Type: python
-    - Version: 1.2.3
+    - Version: 1.2.4
     - Date: 12/10/2026
     - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
@@ -15,8 +15,10 @@
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.2.4 (12/10/2026) — The entries it writes say what changed with no
+      stand-in for a person.
     - 1.2.3 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
-      descriptions and entries it writes name the owner as the owner.
+      descriptions and entries it writes carry no personal name.
     - 1.2.2 (10/31/2026) [dendogg + Anthropic - Claude Opus 5.5] — Writes
       the headers the files now carry, so a rerun no longer rolls them back.
       The bare, ranks and scatter variants take 1.1.2 (10/31/2026), the
@@ -136,7 +138,7 @@ BRAND = os.path.join(ASSETS, "brand")
 TODAY = date(2026, 10, 30)
 DATE_MDY, DATE_ISO, UPDATE_LONG = TODAY.strftime("%m/%d/%Y"), TODAY.isoformat(), TODAY.strftime("%A, %B %d, %Y")
 # Why every file this writes carries a 10/30/2026 patch entry; older entries keep their dates.
-RENAMED = ("at the owner's request the brand files dropped \"conical\" from their names while the "
+RENAMED = ("the brand files dropped \"conical\" from their names while the "
            "logo is still being decided; the letter is the MONOLITH M, built by monolith_m.py "
            "and written up in MONOLITH_M_SYSTEM.md")
 OFFICIAL_RENAMED = ("{version} (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5] — "
@@ -633,15 +635,15 @@ def render_variant(n: int, layout: str = "bare", skin: str = "slate", size: floa
                    f"{renamed} ({DATE_MDY}) [dendogg + Anthropic - Claude Opus 5.5] — Renamed "
                    f"from conical-m-{n}-{layout}-{skin}.svg: {RENAMED}."] + (
                   ["1.2.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The grid's lines "
-                   "are invisible guide paths over the outline, as the owner ruled for a construction "
-                   "template; the filled rects of 1.1.0 painted pixels and widened the bounding "
+                   "are invisible guide paths over the outline, as a construction "
+                   "template needs; the filled rects of 1.1.0 painted pixels and widened the bounding "
                    "box."]
                   if grid else []) + [
                    "1.1.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — Rebuilt with "
-                   "the owner's placements measured from his kit, sides named by faces, and the "
+                   "the placements measured from the hand-built kit, sides named by faces, and the "
                    "construction layout.",
                    "1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Fable 5.1] — First build of the system "
-                   "the owner landed on in conical-monolith-brand-kit.svg."])
+                   "settled in conical-monolith-brand-kit.svg."])
     return fname, doc
 
 
@@ -662,11 +664,11 @@ OFFICIAL = {
                    "tools/build-emblem.mjs wrote its board-logo group into the app bar; since "
                    "2.18.0 the app bar draws the emblem as the M of its wordmark.",
                    OFFICIAL_RENAMED.format(version="1.0.2", group="board-logo"),
-                   "1.0.1 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner asked for "
-                   "the logo in the "
+                   "1.0.1 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The logo goes in "
+                   "the "
                    "web app's header: the page's app bar carries it now, written in by tools/build-emblem.mjs, so "
                    "its path and its board-logo group stay put.",
-                   "1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner made the 4 x 4 Conical M "
+                   "1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The 4 x 4 Conical M is made "
                    "the official logo; first build, from the system."],
     ),
     "emblem": dict(
@@ -687,16 +689,16 @@ OFFICIAL = {
             "of the app bar's wordmark, both from the one copy tools/build-emblem.mjs writes into "
             "index.html. The drawing is unchanged.",
             OFFICIAL_RENAMED.format(version="2.0.1", group="board-emblem"),
-            "2.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner landed on the Conical M and made "
-            "its 4 x 4 panel with pieces the official emblem; the 23 x 24 board M of 1.x is retired. Same path "
+            "2.0.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The Conical M is settled, and "
+            "its 4 x 4 panel with pieces is the official emblem; the 23 x 24 board M of 1.x is retired. Same path "
             "and the same id scheme (board-row-NN-emblem, square-rNN-cNN-emblem, pieces-white-emblem, "
             "piece-white-king-emblem and its -contour- and -face- paths), sides named by faces as the page reads "
             "them; the tiles are now one slate with black mortar.",
             "1.2.0 (10/25/2026) [dendogg + Anthropic - Claude Fable 5.1] — The 23 x 24 board M rebuilt on exact "
-            "30 x 30 px squares at the owner's direction; superseded by 2.0.0.",
-            "1.1.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The pieces are the owner's set as he had "
-            "then drawn it (chess-pieces.svg 1.3.0).",
-            "1.0.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner's concept for MONOLITH's emblem "
+            "30 x 30 px squares; superseded by 2.0.0.",
+            "1.1.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The pieces are the house set as it was "
+            "then drawn (chess-pieces.svg 1.3.0).",
+            "1.0.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The concept for MONOLITH's emblem "
             "made into the source of the loading screen.",
         ],
     ),
@@ -763,13 +765,13 @@ def render_kit(size: float = 1200.0, gap: float = 44.0, skin: str = "slate") -> 
         features=[f"Seven panels of {size:g} px, {gap:g} px apart; canvas {W:g} x {H:g}", *stats],
         keywords=["MONOLITH", "brand kit", "logo", "tiled M", "chess"], width=W, height=H,
         changelog=[f"1.2.1 ({DATE_MDY}) [dendogg + Anthropic - Claude Opus 5.5] — Renamed from "
-                   f"conical-monolith-brand-kit-generated.svg, beside his kit, now "
+                   f"conical-monolith-brand-kit-generated.svg, beside the hand-built kit, now "
                    f"monolith-brand-kit.svg: {RENAMED}.",
                    "1.2.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — The construction "
-                   "panels' grid lines are invisible guide paths over the outline, as the owner ruled "
-                   "for a template.",
+                   "panels' grid lines are invisible guide paths over the outline, as a template "
+                   "needs.",
                    "1.1.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5] — Laid out as "
-                   "the owner's kit (seven panels, construction row on top) with his measured "
+                   "the hand-built kit (seven panels, construction row on top) with its measured "
                    "placements.",
                    "1.0.0 (10/26/2026) [dendogg + Anthropic - Claude Fable 5.1] — First generated kit."],
         id_convention="panel-<n>-<layout> holds one mark; inside it the ids of the variant files, suffixed "

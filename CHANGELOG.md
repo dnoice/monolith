@@ -4,19 +4,21 @@
     - File Name: CHANGELOG.md
     - Relative Path: CHANGELOG.md
     - Artifact Type: docs
-    - Version: 2.19.1
+    - Version: 2.19.2
     - Date: 12/10/2026
     - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
-    - A.I. Acknowledgement: Anthropic - Claude Fable 5.1; Anthropic - Claude
-      Opus 5.5
+    - A.I. Acknowledgement: Anthropic - Claude Fable 5.1; Anthropic - Claude Opus 5.5
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 2.19.2 (12/10/2026) — The release notes say what changed with no
+      stand-in for a person, mostly in the passive, and lines over 100
+      columns are rewrapped. No release of the app.
     - 2.19.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
-      release notes' prose names the owner as the owner and names no local
-      Blender job, folder or other project, on the owner's ruling of
-      12/10/2026; two terms set as code. No release of the app.
+      release notes' prose carries no personal name and names no local
+      Blender job, folder or other project; two terms set as code. No
+      release of the app.
     - 2.19.0 (10/31/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
       2.19.0 notes, and the 28 entries the release moved out of the
       stylesheet and module headers, seven under new headings. This header
@@ -50,7 +52,7 @@ The app was named Wizard's Chess until 2.13.0. Each release below keeps the name
 ## 2.19.0 (10/31/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
 The side panel is redesigned in thirteen steps, to a written spec and a preview whose five open
-choices the owner ruled on: source badges as terms, the chosen option raised with the accent's
+choices were settled: source badges as terms, the chosen option raised with the accent's
 check, gold icon tiles in the cathedral's card heads, Analyze and the Crucible as cards like the
 other tabs, and an index at the top of Settings. Four packages came beside it: the pieces, the words
 that named a person as a source, six small fixes with the engine's other help in a two-player
@@ -123,7 +125,7 @@ up to date and put the asset generators in step with the headers they write.
   the browser's own 2 px border showing where the rows set none; on a phone Analyze's move strip
   is its one row again, 53 px where it took 150 of a 284 px panel; and a switch that is off reads
   as off, a light thumb and edge in a sunk track rather than a greyed one.
-- **The knight and the rook.** On the owner's ruling the knight's neck, head, muzzle, ears and mane
+- **The knight and the rook.** The knight's neck, head, muzzle, ears and mane
   are a little squarer (a superellipsoid at exponent 4.5, not 4), and the rook's merlons are
   blocks with softly rounded edges and corners, their faces still nearly flat so the battlements
   read crisp and the light runs along their edges. Both keep their bounds and places. A merlon has
@@ -239,7 +241,7 @@ up to date and put the asset generators in step with the headers they write.
   `block_surface()` matching the page's own blocks to 1.25e-8 (points) and 4.2e-8 (normals), every
   surface closed and facing out.
 - The words, on their branch, in both worlds at 1600 × 1000 and 390 × 844 (DPR 2): the four
-  Grimoire entries and the pillars help showing the new lines, no tab showing the owner's name in
+  Grimoire entries and the pillars help showing the new lines, no tab showing a personal name in
   its visible text, and no console or page errors. The fifteen stripped SVGs and the logo parse in
   lxml and in Chromium, no `c2pa` is left in them, and the fourteen drawings are identical under
   exclusive C14N; rendered before and after, fifteen PNGs are byte-identical and palette study 03
@@ -316,8 +318,8 @@ up to date and put the asset generators in step with the headers they write.
 
 ## 2.18.0 (10/30/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner asked for an enhancement pass over each main area of the app, to make the game more
-intuitive, and named three things: auto-flip as an option for two players on one screen, a Play
+An enhancement pass over each main area of the app, to make the game more
+intuitive, with three things named: auto-flip as an option for two players on one screen, a Play
 page where the pieces can be moved without starting a game, and alignment and placement that look
 intentional. Each area was audited, then rebuilt in a package of its own (the stage, the frame,
 play, Analyze and the Crucible, and Position, the Grimoire and Settings), with a pass for phones
@@ -358,7 +360,7 @@ brand files.
   widths). Keyboard focus on a segmented choice, such as Opponent or World, rings the whole
   control. In MONOLITH the move box, the selects, the release chip and Position's chips, rows,
   tools and tiles take the same square corners as the buttons beside them.
-- **The wordmark and the app bar.** At the owner's request the emblem stands as the M of the
+- **The wordmark and the app bar.** The emblem stands as the M of the
   wordmark ("[logo]ONOLITH") and the app bar's actions move to the rail. The M is the MONOLITH M
   with its twelve pieces, as tall as the word's capitals and on its baseline, in each world's
   colours. The emblem's drawing is in the page once, for the loading screen to draw square by square
@@ -367,13 +369,13 @@ brand files.
   Sound and the release chip stand at the foot of the rail, under the tabs, the palette as an icon
   button with Ctrl K in its title. Under 900 px, where the rail is the bottom bar, the palette, Flip
   board and Sound go back to the app bar's end, and the release is a line under the wordmark.
-- **The rail's selected tab.** At the owner's request the selected destination is plainer to see:
+- **The rail's selected tab.** The selected destination is plainer to see:
   its pill is filled, and its label written, in a colour of the rail's own (`--md-nav-active`), the
   house gold in the cathedral and MONOLITH's ink in MONOLITH. The old fill was hard to tell from
   the rail, a contrast of 1.51 in the cathedral and 1.10 in MONOLITH; the new one's is 10.27 and
   14.35. A pointer over another tab lays the same colour faintly on its pill and lights its
   label, keyboard focus shows the same, and a tap on a phone's bottom bar leaves no tint behind.
-- **The match strip.** At the owner's request its words line up: in every segment the labels, the
+- **The match strip.** Its words line up: in every segment the labels, the
   values and the larger numbers sit on one baseline, where they were up to 2 px apart, and a
   player with no note leaves no gap after the name. It stands at the app bar's right end, in the
   room the actions left, so it keeps more on a narrower desktop: the levels go under 1100 px and
@@ -410,7 +412,7 @@ brand files.
   stays in reach at the foot of the Play pane at every size. The move box takes SAN up to ten
   characters (exd8=Q+, Nbxd7+, O-O-O+).
 - **A draw against the computer.** Stockfish can be offered a draw on your turn (Draw, or
-  `:draw`), and it answers by a rule the owner agreed. It judges the position at full strength,
+  `:draw`), and it answers by an agreed rule. It judges the position at full strength,
   whatever level it plays at, with a short search of its own (depth 14, at most 0.8 s): it accepts
   when it stands a pawn or more worse or faces a forced mate, and accepts a level position (under
   +0.40 for it) from move 20; otherwise it plays on, and says why. After a decline the
@@ -429,14 +431,14 @@ brand files.
 - **Explore in Analyze.** During a game, a move made in Analyze at the live position, by a click, a
   drag or the move box, starts a line to explore from it and never touches the game; the explore
   chip says "Exploring from the live position", and a typed move goes into a line already on the
-  board, as a click does. At the owner's request it has a switch: Explore on Analyze's board, beside
+  board, as a click does. It has a switch: Explore on Analyze's board, beside
   the layer toggles, Explore in Analyze in Settings' Game card, and `:explore analyze`. It is on by
   default; off, a move made there on your turn is played in the game, as before.
 - **The Analyze mark.** In a two-player game, a side that uses Analyze has consulted the engine,
   and its next move carries the Analyze icon in the move list. It counts once Analyze has shown the
   game's evaluation for 1.5 s, at any of its positions, so passing through the tab marks nothing,
   and at once for a move tried in a line from the live position or a game move played from
-  Analyze with Explore off. As the owner asked, the other player is told when their turn comes. The
+  Analyze with Explore off. The other player is told when their turn comes. The
   PGN follows a marked move with a comment, `{Marble used Analyze before this move}`, the marks
   survive a reload, and an undo keeps those of the positions it returns to. A game against the
   computer, a study, a game loaded for analysis and a Crucible game carry no mark.
@@ -519,8 +521,8 @@ brand files.
   one. On a narrower Analyze stage a pinned engine line has room to show (256 px instead of 164 at
   960 × 700), the X-Ray readout sits next to the WDL column instead of 100 px away, and in the WDL
   column the D figure no longer lands on its neighbours when the chances are lopsided.
-- **The cathedral's columns.** The owner reported jagged, pixelated edges on the cathedral's columns
-  at some camera angles, and narrowed them down: they showed where the light shafts lie behind the
+- **The cathedral's columns.** Jagged, pixelated edges showed on the cathedral's columns
+  at some camera angles, only where the light shafts lie behind the
   columns, seen from outside. The cause was the light pass's composite, which, drawn at a reduced
   resolution, smeared across the columns' silhouettes; the ray march's step banding was ruled out.
   The light is now laid over the scene by depth: against a depth drawn at full resolution, each
@@ -529,33 +531,33 @@ brand files.
   anti-aliasing draws them. The column shafts have 64 sides instead of 20, so their outlines stay
   round and steady as the camera orbits close. The full-size depth takes about 1 to 11 MB more
   video memory at Medium and above, kept down by a one-byte channel.
-- **The knight, rounded.** The owner spotted that the knight read flat and matte beside the rest of
-  the set, and guessed the cause, its flat faces, which the renders confirmed: a flat face mirrors
+- **The knight, rounded.** The knight read flat and matte beside the rest of
+  the set, and the cause was its flat faces, as the renders confirmed: a flat face mirrors
   one direction of the room, so each showed one even tone, while a turned piece carries its
   highlights across itself. The knight's neck, head, muzzle, ears and mane are now blocks whose
   faces bow out (a superellipsoid, n = 4) within the old boxes' bounds, so it keeps its blocky
   outline and its height, and the light runs across it. The scene draws 7.5 % more triangles with
   the same draw calls, about 1 % more GPU time at High.
-- **A softer finish on the dark pieces.** The owner spotted hard white lines running down the dark
+- **A softer finish on the dark pieces.** Hard white lines ran down the dark
   pieces in MONOLITH. They were the room's two strip lights, which obsidian's near-mirror clearcoat
   drew as lines a few pixels wide down each turned body. The clearcoat is now 0.22 rough, not 0.08,
   as rough as the slate beneath it, so the same light spreads into a broad, soft sheen and the set
   stays glossy; the cathedral's pieces barely change.
 - **The loading screen's arc.** As the M is written, White's back rank, rook to rook, flies in
   along its own radii, overshoots and settles in an arc over the emblem, the rooks first and the
-  king and queen last at the crown. It carries over the idea of the owner's own dashboard
+  king and queen last at the crown. It carries over the idea of another dashboard's
   loading screen, whose icons fly in along an arc above its logo. The row breathes while the board
   is built, bows a to h as the glint crosses the emblem, and opens out as the screen lifts; Minimal
   and reduced motion draw it still. The pieces are the house set in the world's accent, written
   into the page by `tools/build-emblem.mjs` 1.3.0 so they paint with the first frame, and the
   emblem leaves the arc its headroom, so the whole stays centred and inside the window on
   desktops, laptops and phones either way up.
-- **The cathedral, by name.** At the owner's request the cathedral is no longer called Gothic: the
+- **The cathedral, by name.** The cathedral is no longer called Gothic: the
   app bar's subtitle (Cathedral world · marble vs. obsidian), the board's label for screen readers,
   the palette's `:world cathedral`, the World setting's note, the Grimoire's Worlds entry, the
   documents and the mockups' taglines now call it the cathedral. The notes on earlier releases
   keep the name they were written with.
-- **The brand files, renamed.** At the owner's request, while the logo is still being decided, the
+- **The brand files, renamed.** While the logo is still being decided, the
   brand files no longer carry "conical" in their names: `assets/brand/CONICAL_MONOLITH_SYSTEM.md`
   is `MONOLITH_M_SYSTEM.md`, `conical-monolith-brand-kit.svg` and its generated twin are
   `monolith-brand-kit.svg` and `monolith-brand-kit-generated.svg`, the variants and their review
@@ -569,8 +571,8 @@ brand files.
   Hint, Calculate moves) carries no Analyze mark; on a phone the handover's notice stays over the
   move strip until OK or the next move; the palette button no longer shows its key, Ctrl K, which
   is in its title and in Settings' keys list; and `assets/monolith-logo.svg`, the bare M, is read
-  by nothing now, so whether it stays is open while the logo is being decided. Each is left for
-  the owner to decide.
+  by nothing now, so whether it stays is open while the logo is being decided. Each is left
+  to be decided.
 - **Headers and documents.** Every file the release changed carries its own version; the page
   header, `js/app/base.js` (the release on screen), README.md and this file carry 2.18.0. A new
   module, `js/game/pgn.js` 1.0.0, writes and reads PGN. README.md, ARCHITECTURE.md, GRAPHICS.md
@@ -608,7 +610,7 @@ brand files.
   during motion, shadow acne, and the ray march's step banding and shadow lookup were ruled out.
   GPU timer queries stayed within 0.2 ms of the old figures at every level, the draw calls are
   unchanged, and the video memory grows by 1.2 to 10.8 MB at Medium and above. Not verified: other
-  GPUs, browsers and phones, and the owner's camera poses, which lie outside the camera's limits.
+  GPUs, browsers and phones, and camera poses that lie outside the camera's limits.
 - The rules, on their branch at 1600 × 1000 and 390 × 844 and again after the merge (92f2f52) at
   1600 × 1000: a draw offered to the computer in nine cases, A to I (the start position; the
   computer a queen down, a queen up, and level at move 25; a mate for either side; an undo while
@@ -651,15 +653,15 @@ brand files.
 
 ## 2.17.0 (10/26/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner landed on the Conical M, the tiled M he worked out as a system
-(`assets/brand/CONICAL_MONOLITH_SYSTEM.md`), and made its 4 × 4 tiling MONOLITH's official logo
-(`assets/monolith-logo.svg`, the bare M) and emblem (`assets/monolith-emblem.svg`, the same M
-carrying twelve pieces of the house set). He asked for the new logo in the app bar; the loading
+The Conical M, the tiled M worked out as a system (`assets/brand/CONICAL_MONOLITH_SYSTEM.md`), is
+settled, and its 4 × 4 tiling is MONOLITH's official logo (`assets/monolith-logo.svg`, the bare M)
+and emblem (`assets/monolith-emblem.svg`, the same M carrying twelve pieces of the house set). The
+new logo goes in the app bar; the loading
 screen takes the new emblem from its file.
 
 - **The logo in the app bar.** The bare M replaces the star mark beside the name, at the same 32 px.
   Its squares take the board diagrams' dark tone, as the loading screen's emblem does: in the
-  cathedral that is the very slate the owner drew the M in (#6f8a91). In MONOLITH they take the
+  cathedral that is the very slate the M was drawn in (#6f8a91). In MONOLITH they take the
   world's light slate (#8C98A8), since its dark slate square (#4E5B6C) sank into the bar at about
   2.5:1, where the light one holds as the steel star did. The mortar is the bar's own colour, one
   pixel wide at any size (a non-scaling stroke): at 32 px the drawing's own mortar is a thirtieth of
@@ -676,7 +678,7 @@ screen takes the new emblem from its file.
   corner; places a piece through the transform on its own paths as well as its group's, since the
   generator puts each piece's matrix on its paths; and writes the app bar's logo from
   `assets/monolith-logo.svg` between new `brand-logo` markers in the page, so neither mark is ever
-  pasted in by hand. The marks themselves come from the owner's brand system,
+  pasted in by hand. The marks themselves come from the brand system,
   `assets/generator/conical_m.py`.
 - **Headers and documents.** The page header, `css/layout.css`, `css/monolith.css` and
   `js/app/base.js` (the release on screen) carry 2.17.0; README.md and ARCHITECTURE.md describe the
@@ -703,7 +705,7 @@ screen takes the new emblem from its file.
 
 ## 2.16.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner asked the loading screen to slow down and breathe, and to bring a loading meter and
+The loading screen slows down and breathes, and brings a loading meter and
 rotating, randomized tips and facts with it, styled for depth and excitement.
 
 - **Slower, with room to breathe.** The M is written in 2.65 s (it was 1.7 s), each square taking
@@ -739,10 +741,10 @@ rotating, randomized tips and facts with it, styled for depth and excitement.
   header the dataset. Shipped headers keep three entries; the five that rolled out are below,
   under Entries moved from file headers.
 
-- **His drawings.** The owner renamed his first meter drawing `graphics-meter-design-v1.0.svg`; the
+- **The drawings.** The first meter drawing is renamed `graphics-meter-design-v1.0.svg`; the
   2.11.0 notes below name it as it was then.
-- **The 3D pieces as .blend files.** The owner asked where the 3D pieces' .blend files were: there
-  were none, since the page builds its pieces in code. Now `assets/models/` holds `piece-pawn.blend`
+- **The 3D pieces as .blend files.** The 3D pieces had no .blend files,
+  since the page builds its pieces in code. Now `assets/models/` holds `piece-pawn.blend`
   … `piece-king.blend`, each piece in marble and obsidian with the pillars' review room, and
   `pieces.blend`, the twelve a square apart. A new Blender script, `tools/build-piece-models.py`,
   builds them from `js/scene/board.js`'s own numbers each time it runs: the profiles through
@@ -776,7 +778,7 @@ rotating, randomized tips and facts with it, styled for depth and excitement.
 - The layout at 390 × 844, 844 × 390 (the card steps aside), 1280 × 800 and 1920 × 1080: everything
   inside the screen, nothing overlapping, no sideways scroll, and the skip hint fits the device.
 - Recorded in both worlds and on a phone with the boot held 0.7 s, and reviewed frame by frame;
-  recordings sent to the owner.
+  recordings sent for review.
 - The pieces, in Blender 5.2: every exporter writes its .glb, and every exported piece, both woods,
   matched the page's own (three.js r147 running `board.js`'s lathe, GEO table and `buildPiece()`)
   part by part, every vertex within 1.5e-7 both ways. No path of the machine that built them is in
@@ -793,9 +795,9 @@ rotating, randomized tips and facts with it, styled for depth and excitement.
 
 ## 2.15.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner asked for the loading screen to be animated, sophisticated, in four to six seconds. He
-also finished reworking his piece set, redrew the graphics meter (version 1.2 of his drawing), and
-asked for every asset to live under `assets/`.
+The loading screen is animated, sophisticated, in four to six seconds. The piece set's rework is
+finished, the graphics meter redrawn (version 1.2 of its drawing), and every asset lives under
+`assets/`.
 
 - **The loading screen, animated.** About five seconds in three stages, after which it lifts:
   1. The M is written, square by square along the letter's stroke (up the left leg, down to the
@@ -804,7 +806,7 @@ asked for every asset to live under `assets/`.
   2. The board is built while the screen rests. The page's boot now runs only once the M is
      written, so its long tasks fall in this pause rather than in the motion; if it takes more than
      a second, a bar sweeps.
-  3. Once the board has drawn, the owner's pieces are set down in turn, the sides alternating from
+  3. Once the board has drawn, the house pieces are set down in turn, the sides alternating from
      the pawns to the kings, and a glint crosses the emblem corner to corner. The screen then lifts,
      the emblem coming forward as it fades.
 
@@ -813,15 +815,15 @@ asked for every asset to live under `assets/`.
   the pieces are set, the frame loop draws nothing under the screen. Reduced motion keeps it still
   and lifts it as soon as the board has drawn. Every square's and piece's moment is a class
   `tools/build-emblem.mjs` gives it, so the stylesheet times the first stage before any script runs.
-- **The house piece set, reworked.** The owner redrew the pawn and the king and adjusted the
-  knight's nostril, to make the set wholly his own; each piece is now one contour and one face. His
-  redraw had the kings and queens on each other's files, and at his word they are back on their own,
+- **The house piece set, reworked.** The pawn and the king are redrawn and the
+  knight's nostril adjusted, to make the set wholly original; each piece is now one contour and one
+  face. The redraw had the kings and queens on each other's files, and they are back on their own,
   each moved one square. The drawing's ids, header and metadata were applied again (Inkscape had
   given the regrouped parts its default ids), and it now ships with MONOLITH as
   `assets/chess-pieces.svg`. `tools/build-piece-set.mjs` reads it by default, finds each piece
-  wherever it stands, and places it through every group around it, since his new grouping moves some
+  wherever it stands, and places it through every group around it, since the new grouping moves some
   of them. The board diagrams, the graphics meter and the emblem all carry the new pieces.
-- **The graphics meter, as the owner redrew it.** The cells meet edge to edge on a dial a little
+- **The graphics meter, redrawn.** The cells meet edge to edge on a dial a little
   more than a half circle, the two end cells cut flat by the base line, each panel inset evenly. The
   needle is one shape with the hub ring, raised off the base with the pawn in its eye, and turns
   about the hub. The ribbon is gone, and the chosen cell sits above its neighbours now that they
@@ -845,9 +847,9 @@ asked for every asset to live under `assets/`.
   blocked, a module missing, a frame that always throws, a boot step that throws, JavaScript off,
   the page from disk and no WebGL at all each end as they should.
 - The animation recorded in both worlds and reviewed frame by frame; Chrome draws black where a
-  colour-mix keyframe has an implied end, so the glint's ends are written out. Recordings sent to
-  the owner.
-- The new pieces against the owner's drawing, square by square: every piece the diagrams draw
+  colour-mix keyframe has an implied end, so the glint's ends are written out. Recordings sent for
+  review.
+- The new pieces against the drawing, square by square: every piece the diagrams draw
   matches the drawing to within 0.01% of its pixels. The emblem's twelve pieces sit on the same
   squares as before, in the right woods.
 - The meter at Minimal, Medium, High and Ultra, in both worlds and at phone width: the needle
@@ -863,8 +865,8 @@ asked for every asset to live under `assets/`.
 
 ## 2.14.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner drew a hero image for the new name, an M of chessboard squares with his house piece set
-standing on it, and asked whether it could become a loading screen in the app's colours. The page
+A hero image for the new name, an M of chessboard squares with the house piece set standing on
+it, becomes a loading screen in the app's colours. The page
 now opens on it.
 
 - **The screen.** From the first paint until the 3D board has drawn its first frame: the emblem,
@@ -874,15 +876,15 @@ now opens on it.
   the cathedral for the rest), so the screen and the frame around it appear in that world from the
   start.
 - **Its colours.** The emblem's squares and woods are the board diagrams' custom properties
-  (`css/position.css`): in the cathedral the squares the owner drew it on (#e6e6e6 and #6f8a91), in
+  (`css/position.css`): in the cathedral the squares it was drawn on (#e6e6e6 and #6f8a91), in
   MONOLITH the slate pair, with boxwood and ebony pieces in both. The seams between the squares are
   the stage colour. The bar is the world's primary colour: gold in the cathedral, ink in MONOLITH,
   whose solved stops keep cyan for meaning.
-- **The emblem.** `assets/monolith-emblem.svg` is the owner's concept as a house-standard source:
-  the ✒ header, a title, his Inkscape view, Dublin Core metadata, and every square and piece named,
+- **The emblem.** `assets/monolith-emblem.svg` is the concept as a house-standard source:
+  the ✒ header, a title, its Inkscape view, Dublin Core metadata, and every square and piece named,
   the pieces' parts after the house piece set's. Its pieces are named White and Black by their
   faces, as the page reads them; the concept's ids, copied from the piece set's drawing, ran the
-  other way. His concept stays beside it in `assets/` as he drew it.
+  other way. The concept stays beside it in `assets/` as drawn.
 - **Into the page.** `tools/build-emblem.mjs` writes the emblem into `index.html` as inline SVG
   between two markers, its fills turned into classes: about 100 KB, 27 KB compressed. Inline, it
   needs no request and takes the world's colours from the stylesheet.
@@ -913,10 +915,10 @@ now opens on it.
   (gone at the 8 s fallback), a boot step that throws (gone at once, the error still raised),
   JavaScript off, the page from disk (gone, the note showing) and no WebGL at all (gone, the WebGL
   notice showing).
-- The screen rendered at 1280 × 800, 390 × 844 and 844 × 390 in both worlds; previews sent to
-  the owner.
+- The screen rendered at 1280 × 800, 390 × 844 and 844 × 390 in both worlds; previews sent for
+  review.
 - `tools/build-emblem.mjs` run twice: the second run finds the page current. Rebuilt from the
-  owner's drawing by its default path, `js/data/piece-set.js` is byte for byte the shipped file, and
+  drawing by its default path, `js/data/piece-set.js` is byte for byte the shipped file, and
   the model packer, by its default folder, writes the nine published wrappers byte for byte. Under
   Node's Windows path rules the default paths now resolve to the project's folders, where they gave
   `\C:\…` before; the tools were not run on Windows itself.
@@ -933,8 +935,8 @@ now opens on it.
 
 ## 2.13.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner renamed the app MONOLITH. The name was already its second world's, the instrument he
-designed in his plates; it now names the whole app as well, and the world keeps it.
+The app is renamed MONOLITH. The name was already its second world's, the instrument designed
+in the plates; it now names the whole app as well, and the world keeps it.
 
 - **On screen.** The app bar, the tab's title, the version chip, About and `:version` say
   MONOLITH, and so does the note shown when the page is opened from disk. In the Grimoire a term's
@@ -950,7 +952,7 @@ designed in his plates; it now names the whole app as well, and the world keeps 
 - **The .blend files.** Each collection exporter is now named glTF for MONOLITH, the Rook's and
   `pillars.blend`'s ten included. The name is a fixed 64-byte field, rewritten in place, and only
   the compressed frames that hold it were rewritten, at Blender's own settings.
-- **A tenth pillar model.** The Rook, the owner's idea of a pillar that looks like one of the
+- **A tenth pillar model.** The Rook, a pillar that looks like one of the
   pieces, came from the Blender build (`monoliths_build.py` 1.5.0): the game's rook drawn up into
   a column, one watertight mesh, in `column-rook.glb` and `column-rook.blend`, and in
   `pillars.blend` beside the other nine. No style uses it yet; `models/MANIFEST.md` has its rows.
@@ -959,7 +961,7 @@ designed in his plates; it now names the whole app as well, and the world keeps 
   matches its Version; in 27 files the title had stayed behind. Headers that named the page
   `wizards-chess.html` name it `index.html`, its file in the repository. Shipped headers keep three
   entries; the 21 that rolled out are below, under Entries moved from file headers.
-- **The engine's source.** As the owner asked, his fork of stockfish.js also keeps the network the
+- **The engine's source.** The project's fork of stockfish.js also keeps the network the
   build embeds, `nn-61e7af4bb97d.nnue`, on its `v19.0.1-net` branch: one commit on top of the
   `v19.0.1` tag, so the fork builds this engine without a download. The file is the network inside
   the vendored `stockfish-19-lite-single.wasm`, byte for byte; `engine/README.md` says where it is.
@@ -983,13 +985,13 @@ designed in his plates; it now names the whole app as well, and the world keeps 
 - The fork's `v19.0.1-net` branch, fetched fresh, holds the network at its SHA-256, and that
   network equals, byte for byte, the one in the vendored WebAssembly's data segments.
 - Not tested here: real GPUs, Firefox and Safari, phones and tablets, and a live deployment on
-  GitHub Pages. The README's screenshots still show the old name in the app bar; the owner asked to
-  hold them.
+  GitHub Pages. The README's screenshots still show the old name in the app bar; they are held
+  for now.
 
 ## 2.12.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-With the graphics levels settled, the owner asked for a project-wide audit, cleanup and hardening
-pass to prepare the repository for a public release. Four read-only audits covered the six
+With the graphics levels settled, a project-wide audit, cleanup and hardening
+pass prepares the repository for a public release. Four read-only audits covered the six
 destinations and the code beneath them: rules, game flow and the engine; Analyze and the Crucible;
 Position, the Grimoire, the palette, Settings and the saved preferences; and the scene, the renderer
 and the frame loop. This release fixes what they found. Nothing about how the game looks or plays
@@ -1133,27 +1135,27 @@ rather than WebGL 2.
 in `css/tokens.css` already covers, and `renderStudies()`, which nothing called, are gone.
 `clearFragments()` moved from `game/flow.js` to `scene/board.js`, beside the fragments it clears.
 
-**The repository.** The owner chose the MIT License for the project's own files, `LICENSE`: anyone
-may use, change and share them, keeping his copyright notice with them, and they come with no
+**The repository.** The project's own files are under the MIT License, `LICENSE`: anyone
+may use, change and share them, keeping the copyright notice with them, and they come with no
 warranty. The Stockfish engine keeps its GPL-3.0. `.gitignore` (operating-system and editor files,
 Node logs, the calibrator's `calibration.csv`, the `.glb.json` wrappers, Blender's backups, local
 secrets) and `.nojekyll` (GitHub Pages serves the folder as it is) are new. The README is the front
 door, with screenshots of the app in `assets/screenshots/`. `engine/README.md` now says where the
 engine's complete source is (stockfish.js 19.0.1, by tag and commit), as GPL-3.0 asks of anyone who
-publishes it: upstream, and in the owner's own fork, `dnoice/stockfish.js`, so the source stays
-available from his account whatever happens upstream.
+publishes it: upstream, and in the project's own fork, `dnoice/stockfish.js`, so the source stays
+available whatever happens upstream.
 
-- **The .blend files** no longer carry the owner's Windows username, as he asked. Blender kept it in
+- **The .blend files** no longer carry a Windows username. Blender kept it in
   one place in each file: the folder the Shading workspace's File Browser last showed. That folder
   is blanked in all ten files, and only the compressed frame that holds it was rewritten, at the
   settings Blender itself uses. `models/MANIFEST.md` has the new sizes and hashes, and a step for
   keeping a re-saved file clean: clearing the folder from inside Blender leaves the old path in the
   file after its first character.
-- **The calibration kit**, which the owner chose to publish, sat in `engine/` inside a second folder
+- **The calibration kit**, which is published, sat in `engine/` inside a second folder
   of the same name. Its engine was a byte-for-byte copy of `engine/`, and its calibrator (1.0.0) and
   page (1.3.0) were older versions of `tools/calibrate.js`, which still reads a single-file page,
   and of the page. Its guide is now `CALIBRATION.md` at the root, for running the calibrator from
-  the project folder. The kit's other files stay on the owner's machine in `archive/`, which
+  the project folder. The kit's other files stay local in `archive/`, which
   Git leaves out.
 
 **Checked.**
@@ -1189,7 +1191,7 @@ available from his account whatever happens upstream.
 
 ## 2.11.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner drew a concept for choosing the graphics level
+A drawn concept for choosing the graphics level
 (`graphics-meter-design-concept-rough-draft-needs-tuning.svg`): a half-dial of five cells, each a
 frame with an inset panel holding a chess piece turned to face out from the centre, from the rook on
 the left through the knight, bishop and queen to the king on the right, and a needle from a ribboned
@@ -1199,11 +1201,12 @@ hub holding a pawn. It replaces 2.10.0's bar ladder in Settings → Graphics, in
 **From the drawing to the page.** The drawing was marked a rough draft to be tuned, so its shapes
 are computed rather than traced. There is one centre and one band (outer radius 141, inner 83, in a
 320-wide box), and the cells are parted by gaps 3 units wide all the way along. Each panel is inset
-6, and the names run on an arc just outside the band. The pieces are the owner's house set (the same
+6, and the names run on an arc just outside the band. The pieces are the house set (the same
 drawing the Position tab uses), in back-rank order: the a- to e-file pieces, rook, knight, bishop,
 queen and king, for Minimal, Low, Medium, High and Ultra. The pawn sits in the hub. The chosen cell
-shows its piece in his woods (boxwood face, ebony line), with a gold edge; the others show theirs in
-the panel's own tones. The needle eases to a new level with a small overshoot, or jumps when motion
+shows its piece in the house woods (boxwood face, ebony line), with a gold edge;
+the others show theirs in the panel's own tones.
+The needle eases to a new level with a small overshoot, or jumps when motion
 is reduced or Animation is Minimal. While Automatic is on, the hub's ring is lit. Under the dial a
 line names the level and how it was chosen: Automatic, chosen by hand, or Custom.
 
@@ -1234,7 +1237,7 @@ levels in order on any screen, and it is used only to place the needle and to na
 
 ## 2.10.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner asked for a more realistic, logical, tiered graphics quality system. The page had three
+A more realistic, logical, tiered graphics quality system. The page had three
 tiers (High, Balanced, Low) and Auto. The gap between Balanced and Low was the whole pipeline at
 once, Auto chose by the window's width alone, and it could only step down. A new module,
 `js/scene/quality.js`, now holds five levels, seven settings to fine-tune, and an Automatic that
@@ -1262,10 +1265,11 @@ use draws and what it suits. The palette has `:quality ultra`, `high`, `medium`,
 **Fine-tune.** Under the ladder, Fine-tune lists the settings in use: HDR rendering, resolution
 (up to 2×, up to 1.5×, 1× or 0.75×), anti-aliasing (4× or 2× multisampling, or off), light shafts
 (ray-marched at ¾, ½ or ¼ resolution, or planar), reflections (full, sharp, soft or off), shadows
-(4096, 2048 or 1024 px, or off) and bloom. Changing one makes the graphics Custom. A combination that
+(4096, 2048 or 1024 px, or off) and bloom. Changing one makes the graphics Custom.
+A combination that
 matches a level selects that level again: shadows back to 2048 px after a change at High is High,
 and HDR turned on at Minimal is Low. A setting that cannot act shows what is drawing instead and
-cannot be changed, as the owner's rule against interfaces that lie about their state asks. Without
+cannot be changed, as the rule against interfaces that lie about their state asks. Without
 HDR, anti-aliasing reads "The browser's", light shafts read Planar and bloom reads Off. Options
 beyond the GPU's multisample or texture limits are not offered. Turning shadows off frees the key
 light's shadow map; the lit materials recompile without the shadow lookups, and the light shafts
@@ -1338,20 +1342,20 @@ changed, but if it runs slow, Settings says so until the frames recover.
   levels. 9 checks, all passing.
 - The Settings panel at desktop width in both worlds and at phone width (390 px): five levels fit,
   no label is cut, no horizontal overflow.
-- No regressions: the Position checks (65) and the pillar checks (11) all pass. The owner's layout
-  (index.html, the .glb models) boots with a saved Balanced shown as Medium.
+- No regressions: the Position checks (65) and the pillar checks (11) all pass. The project
+  folder's layout (index.html, the .glb models) boots with a saved Balanced shown as Medium.
 - Every file passes the static checks (imports, exports, free names), and every shipped header
   keeps at most three entries.
 
 ## 2.9.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner finished his pillars in Blender (`models/` with `MANIFEST.md`) and asked for
-the big swap. Nine models came, each with the .blend it was exported from: three monoliths, each
+The pillars are finished in Blender (`models/` with `MANIFEST.md`), and the big swap is
+made. Nine models came, each with the .blend it was exported from: three monoliths, each
 made for its place (the stele in the centre, the rift on the left, the spire on the right), and six
 columns built at the centre's size, three classic (Doric, Tuscan, and the Solomonic, a barley
 twist) and three modern (Halo, Fin, and the Prism, its chamfers lit cyan); the Solomonic and the
-Prism, which arrived while the swap was under way, are each one solid mesh. He also spotted thin
-bars popping in and out between the cathedral's columns.
+Prism, which arrived while the swap was under way, are each one solid mesh. Thin bars also
+popped in and out between the cathedral's columns.
 
 **The pillars.** A new module, `js/scene/pillars.js`, puts the models on MONOLITH's three pillar
 places. Settings has a new choice, MONOLITH pillars, and the palette has `:pillars monoliths`,
@@ -1369,7 +1373,7 @@ Each file is fetched once, read by three.js r147's GLTFLoader (a new script from
 the other three.js examples) and shared between the places that use it. The published page's host
 serves no .glb, so it carries each model as `.glb.json`, the same bytes as base64 in JSON, written
 by a new tool, `tools/pack-models.mjs`; the page asks for the .glb first and the wrapper second,
-then asks each host for what it had. The owner's folder needs no wrappers: Live Server serves the
+then asks each host for what it had. The project folder needs no wrappers: Live Server serves the
 .glb. Placement follows the
 manifest: the origin at the bottom centre, 0.15 sunk into the floor (times the scale) as the built
 bases are, the front toward the board, and a column scaled evenly to its place's height (0.827 on
@@ -1379,7 +1383,7 @@ every mesh casts and receives shadows. The built pillars stay in the scene as th
 swaps to its model only once the file has loaded, and keeps its built pillar if the file cannot
 load, which Settings then says. The files load a moment after the page starts, so they never
 compete with the boot, and a newer choice always wins over a file that arrives late. The .blend
-files are his sources and are not published or loaded.
+files are the sources and are not published or loaded.
 
 **The bars between the cathedral's columns.** They were the lancet windows' mullions. The aisle
 walls are one-sided, so when the camera orbits out past one (at the sides, from about distance 11;
@@ -1407,28 +1411,28 @@ the nave as the wall does: the same divider from inside, gone with its wall from
 
 ## 2.8.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-Two things the owner brought on the same morning: his finished house piece set, to use on the
+Two things on the same morning: the finished house piece set, to use on the
 Position tab, and the match strip in the app bar, which before a game looked out of place.
 
-**The house piece set.** The owner drew a full chess set in Inkscape for ChessWorkstation
+**The house piece set.** A full chess set drawn in Inkscape for ChessWorkstation
 (`chess-pieces.svg` 1.2.0): six pieces in one grammar, a contour of constant width around flat
 faces, with the knight on its own foot and the king and bishop, the two that carry a cross, on a
 curved one. The board diagrams on the Position tab (study cards, Up next, the detail board, the
 structure map, the board editor and its tray, the material rows, the pawn's road) now draw it in
 place of the stand-in silhouettes 2.7.0 shipped with.
 
-- `tools/build-piece-set.mjs` reads his drawing and writes `js/data/piece-set.js`, a new plain
+- `tools/build-piece-set.mjs` reads the drawing and writes `js/data/piece-set.js`, a new plain
   script (`PIECE_SET`). It takes the ebony-faced pieces (the ones with White's ids), moves each onto
-  its own square, copies the path data exactly as drawn, and turns his two colours into custom
+  its own square, copies the path data exactly as drawn, and turns its two colours into custom
   properties: `--pc-face` for the faces and `--pc-line` for the contour and the marks inside a face.
   It records the drawing's version and SHA-256, keeps its own version and changelog from one build
   to the next, and stops rather than writing a partial set if a piece, square or colour is missing.
-- The woods swap roles between the sides, as he drew them: White has boxwood faces (#decd87) with an
-  ebony contour (#1a1a1a), Black the reverse. His layout leaves open which wood is White; here the
+- The woods swap roles between the sides, as drawn: White has boxwood faces (#decd87) with an
+  ebony contour (#1a1a1a), Black the reverse. The layout leaves open which wood is White; here the
   game settles it, since White is the marble, light side.
-- The cathedral's diagram squares are now the ones he drew the set on (#e6e6e6 and #6f8a91), where
+- The cathedral's diagram squares are now the ones the set was drawn on (#e6e6e6 and #6f8a91), where
   boxwood reads best; MONOLITH keeps its slate squares and the same woods.
-- A piece fills its square, with the margins he drew, instead of being inset.
+- A piece fills its square, with the margins as drawn, instead of being inset.
 
 **The match strip before a game.** It read "Play, New game | Next, Choose and start": the Play
 panel's own heading repeated, an instruction where the strip reports state, and the phrase set in
@@ -1443,8 +1447,9 @@ takes the larger size anywhere in the strip, so "Viewing move 12" and the like n
 - The Position flow run from 2.7.0, 65 checks, all passing, no page errors, with the new pieces in
   every diagram.
 - Screenshots of every Position view in both worlds, and the pieces on four palettes side by side
-  (the cathedral's old squares, his own, MONOLITH's with the woods, and MONOLITH's with ivory and
-  ink), at full size, as 120-pixel thumbnails and as icons on a dark card, which chose the palette.
+  (the cathedral's old squares, the drawing's own, MONOLITH's with the woods, and MONOLITH's
+  with ivory and ink), at full size, as 120-pixel thumbnails and as icons on a dark card, which
+  chose the palette.
 - The match strip before a game against the computer, against a friend, with the die, in MONOLITH,
   and in a game after 1.e4: the text of each read back and the strip seen.
 - The piece-set build run twice on the same drawing writes the same file byte for byte.
@@ -1452,7 +1457,7 @@ takes the larger size anywhere in the strip, so "Viewing move 12" and the like n
 
 ## 2.7.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner found the new Position tab awkward and asked for a more intuitive and smarter workflow
+The new Position tab was awkward; it needed a more intuitive and smarter workflow
 with stronger visuals, "not just a stack of text blocks". The tab was four cards stacked one under
 the other (the study in progress, the board read aloud as a two-column list, the FEN with its field
 chips, and a text list of studies), so every task meant scrolling past the other three, and nothing
@@ -1538,8 +1543,8 @@ Position tab's panel is 400 pixels wide by default on screens 1,280 pixels and w
 
 ## 2.6.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner served 2.5.0 through Live Server and found it all present, then turned to MONOLITH, with
-screenshots: from certain angles the board showed glaring white hot spots (the cathedral looks
+2.5.0, served through Live Server, was all present. MONOLITH was not, as screenshots showed:
+from certain angles the board showed glaring white hot spots (the cathedral looks
 right), and the pillars were still awkward, flat panes that might do better with some geometry and
 depth. Both were there before the split.
 
@@ -1568,7 +1573,7 @@ from high over the board's far side now lights the monoliths alone, lighter at t
 stand solid against the haze; the board lies outside its cone. The top of each monolith is where it
 was, and the base still stands 15 cm into the floor.
 
-The owner is modelling a pillar in Blender. When it arrives it can replace these (a glTF file loaded
+A pillar is being modelled in Blender. When it arrives it can replace these (a glTF file loaded
 at run time); the built ones stay as the fallback.
 
 **Checked.**
@@ -1584,13 +1589,13 @@ at run time); the built ones stay as the fallback.
 
 ## 2.5.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner found the single HTML file getting unwieldy and asked for a proper separation of concerns
-before any more updates. He runs the page from VS Code's Live Server, so the code could become ES
+The single HTML file was getting unwieldy, so it gets a proper separation of concerns
+before any more updates. The page runs from VS Code's Live Server, so the code could become ES
 modules. The game is unchanged: this release moves code, it does not rewrite it.
 
 **Where everything went.**
 
-- **The page** (`wizards-chess.html`; `index.html` in the owner's copy) keeps the markup and the ✒
+- **The page** (`wizards-chess.html`; `index.html` in the project folder) keeps the markup and the ✒
   header: 707 lines instead of 8,748.
 - **The stylesheet**: 12 files in `css/`, cut at its section breaks and linked in their original
   order, so the cascade is the same.
@@ -1617,7 +1622,7 @@ The early `return` when WebGL is missing became `BootHalt`, thrown by the render
 
 **Shared state.** An imported binding is read-only, so the 22 variables that more than one module
 assigns now live in one object, `app`, in `js/app/store.js` (`app.busy`, `app.view`, `app.hint`
-and so on), each with its owner and a line on what it means. The plan sent to the owner called it
+and so on), each with its owner and a line on what it means. The plan called it
 `S`; `S` is already a local name in three functions, so it is `app`.
 
 **How it was cut.** Not by hand. A script parsed the old main script (acorn), resolved every name
@@ -1676,7 +1681,7 @@ and other template literals were never re-indented.
 
 ## 2.4.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner asked for the Position sidebar to be enhanced into "more insightful and ideal learning
+The Position sidebar is enhanced into "more insightful and ideal learning
 components". It had a FEN box and four practice positions; it now has four cards, the active
 one first.
 
@@ -1728,7 +1733,8 @@ hints, and "Read about" links into the Grimoire.
 Every study was checked with the vendored Stockfish 19 before it went in: each puzzle move is
 the engine's unique best and each reply its best defence; each practice position evaluates as
 its goal says; each mate par is Stockfish's quickest mate. Two candidates failed and were
-redrawn (a skewer blocked by a pawn, and a pin the defender could break), and one practice position was
+redrawn (a skewer blocked by a pawn, and a pin the defender could break),
+and one practice position was
 dropped (a bishop and wrong rook's pawn fortress Stockfish scored at +0.82). The checks ship as
 `tools/verify-studies.mjs`; `STUDIES.md` documents the dataset, the judging and how to add a
 study.
@@ -1767,12 +1773,12 @@ study.
 
 ## 2.3.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner's round from play-testing 2.2: a Coach that is true to its title, a reference for every
+A round from play-testing 2.2: a Coach that is true to its title, a reference for every
 term, the X-Ray's card out of the way, a Play panel with hierarchy, and a header that informs.
 
-**A Coach that coaches.** The owner's note: the Coach was an engine line readout. It now reads the
+**A Coach that coaches.** The Coach was an engine line readout. It now reads the
 game as a coach at the board would, and every sentence comes from a dataset of its own,
-`COACH_VOICE`, written in one voice at his direction (style guide and schema in COACH_VOICE.md).
+`COACH_VOICE`, written in one voice (style guide and schema in COACH_VOICE.md).
 The page never invents a sentence; it picks a line and fills its slots with checked facts.
 
 - *Your move* gets a verdict against the engine's best, graded by the expected score it gives up:
@@ -1806,18 +1812,18 @@ The page never invents a sentence; it picks a line and fills its slots with chec
 - *The turn card names the opening* with its ECO code (C50 · Italian Game), as far as the game
   has followed the list.
 - *House maxims* close a mistake or a blunder, chosen by the kind of lesson, never two in a row.
-  One is the owner's own: "Aim twice, shoot once: look at every capture and check before you move."
+  One is the house's own: "Aim twice, shoot once: look at every capture and check before you move."
 
 The Coach runs its own Stockfish (32 MB, MultiPV 3 to depth 12 within 1.5 s per position), so
 grading never waits on the opponent's engine. Comments switch off in the Coach card's header or
 with :coach. The evaluation bar, best line and Calculate moves stay, folded under Engine lines.
 
-*Research behind it.* The owner asked for the Coach's logic to cover as much ground as research
+*Research behind it.* The Coach's logic covers as much ground as research
 allows, so its judgements follow published sources rather than guesses:
 
 - The grade bands are chess.com's move-classification bands (expected score lost), and the curve
   from centipawns to expected score is lichess's (WinPercent.scala); the page's logistic constant,
-  fitted earlier to the owner's recorded field, turned out to be the same curve.
+  fitted earlier to a recorded field, turned out to be the same curve.
 - Mates follow lichess's Advice.scala: allowing a mate is a blunder unless the mover already stood
   at −7.00 (a mistake) or −10.00 (an inaccuracy), and a mate let go is graded by what remains.
 - Brilliant follows the common definition: a sacrifice of two points or more that the engine
@@ -1829,7 +1835,8 @@ allows, so its judgements follow published sources rather than guesses:
 
 **The Grimoire.** A new tab on the rail: a reference for 137 terms in and around the interface,
 written for this app and checked against its code (the three drafting runs were stopped before they
-wrote anything, so the entries were written directly). Each entry has a definition, how it reads in a game, in analysis and inside
+wrote anything, so the entries were written directly). Each entry has a definition, how it reads
+in a game, in analysis and inside
 the engine, where it appears in Wizard's Chess (with a jump to that tab), an example and related
 terms. The index searches terms, other names and the text, by category (Rules, Notation,
 Tactics, Evaluation, Engine, Analysis, Testing, Interface), with / to search. Across the app,
@@ -1838,7 +1845,7 @@ labels with a dotted underline are terms: a click or Enter opens a short card be
 same way. `:define <term>` opens an entry from the palette. Opening the Grimoire never changes the
 world, and it hides the move list for reading room.
 
-**The X-Ray, out of the way and saying more.** The owner's note: the card was still in the way, and
+**The X-Ray, out of the way and saying more.** The card was still in the way, and
 the ring's red arc could do more. The readout now docks at the board's left edge (and moves right
 only while the inspected square would sit under it; a strip along the bottom on phones). The
 ring is a gauge read clockwise from the top: the arc is the expected score the best move onto the
@@ -1850,20 +1857,20 @@ rim outside carries the square's state: crimson and breathing when a piece there
 when it is outnumbered or attacked by something cheaper. The readout lists the pieces by side
 and names the state (Hanging, Outnumbered, Defended, White controls, Contested and so on).
 
-**Play in cards.** The owner's note: the panel was awkward, with COACH sitting there without
+**Play in cards.** The panel was awkward, with COACH sitting there without
 hierarchy. Every block is now a card with a head (icon, title, and the value it is about on the
 right): the turn card with Hint and Undo and the move number; the Coach; the computer's strength
 with the level's name. New game and Resign sit apart at the foot. The new-game form uses the same
 cards. Group titles elsewhere end in a hairline.
 
-**The match strip.** The owner's note: "You vs Stockfish · move 2" read as an afterthought. The app
+**The match strip.** "You vs Stockfish · move 2" read as an afterthought. The app
 bar's centre is now a pill: the players with the side to move ringed (and the computer's level),
 the move number with what is happening (your move, Stockfish thinking, check, the result), and
 the last move. Analyze shows the position's name, move, side to move and search depth; Crucible
 the two engines, games played and the verdict. It narrows with the bar and appears in both
 worlds.
 
-**Also.** The copy for the owner's folder now puts the title, meta, ✒ header, font links and styles
+**Also.** The copy for the project folder now puts the title, meta, ✒ header, font links and styles
 in the `<head>` (they sat inside `<body>` before; browsers tolerated it), with `lang="en"`.
 
 **Fixed along the way.**
@@ -1896,9 +1903,9 @@ in the `<head>` (they sat inside `<body>` before; browsers tolerated it), with `
 
 ## 2.2.1 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-Two of the owner's notes on MONOLITH, from his screenshot of Analyze.
+Two notes on MONOLITH, from a screenshot of Analyze.
 
-**Steel edges that hold.** The owner saw the monoliths' edges as paper-thin lines that broke into
+**Steel edges that hold.** The monoliths' edges showed as paper-thin lines that broke into
 jagged dashes. Each edge was its own box, 18 mm across (12 mm on the plinth). At the monoliths'
 distance that is under a pixel, so the rasteriser kept and dropped it pixel by pixel, and the
 line broke up and crawled as the camera moved. The edge boxes are gone (13 meshes). The plinth
@@ -1908,7 +1915,8 @@ derivative. The band is 12 mm on each face that meets at the edge, never narrowe
 smoothed across a pixel and a half and faintly haloed. Up close it is as wide as the steel; far
 off it holds two pixels. Seen at an angle, both faces light, so a corner reads as a bevel. A
 monolith's front face is framed on all four sides (its foot is under the floor), and so is the
-plinth's top. Each monolith now stands 15 cm into the floor. Two of them floated 5 cm above it, a gap the
+plinth's top. Each monolith now stands 15 cm into the floor. Two of them floated 5 cm above it,
+a gap the
 mirror floor could show.
 
 **A flip that turns the board, not the world.** Flipping the board swung the camera 180° around
@@ -1941,14 +1949,14 @@ measured here):
 
 ## 2.2.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-A round of the owner's notes from his desktop copy, each fixed where it started.
+A round of notes from a desktop copy, each fixed where it started.
 
 **A steady dock.** In Analyze the dock under the board grew in steps as lines and notes arrived,
 and each step shortened the board, which read as a stutter. The dock now keeps a fixed height
 while shown (by default clamp(170 px, 32 vh, 300 px)); what does not fit scrolls inside it under a
 sticky Synaptic PV header. The board always keeps at least 240 px.
 
-**Drag handles.** On the owner's request the containers get drag handles: the dock's top edge, the
+**Drag handles.** The containers get drag handles: the dock's top edge, the
 side panel's left edge and the move list's top edge. In Crucible the dock handle sizes the
 heartbeat itself, so a taller dock is a more granular heartbeat. Sizes are saved per destination
 (prefs.ui), arrow keys step 16 px (48 with Shift), and Home or a double-click returns to the
@@ -1958,7 +1966,7 @@ shown. While a handle moves, the 3D view stretches and re-renders at its new siz
 pauses (120 ms) or ends, since a resize reallocates the HDR, haze and mirror targets; ordinary
 resizes are coalesced to one per frame.
 
-**No more chip glitching.** The owner still saw the Synaptic chips glitch. A search refreshes the
+**No more chip glitching.** The Synaptic chips still glitched. A search refreshes the
 lines several times a second, and each refresh rebuilt the chip grid under the cursor, moving the
 chip being read, re-firing its hover and swapping the phantoms. While the pointer or keyboard
 focus is in the grid, the chips are now held (the header says "held while you read · updates
@@ -1966,9 +1974,10 @@ when you leave"), previews read the same snapshot the chips show, and a new posi
 held. Phantoms are keyed by the projected position, so the same position is never rebuilt.
 Evaluation labels on the chips keep a fixed width, so a changing number cannot shift its row.
 
-**Previews that say what changes.** The owner found the whole second set of phantoms at 90 % over
-the real set at 30 % hard to read, and asked for smoother movement between chips. A scrubbed line is
-now shown as a difference from the board: a piece that ends where it stands stays solid with no
+**Previews that say what changes.** The whole second set of phantoms at 90 % over
+the real set at 30 % was hard to read, and movement between chips was rough.
+A scrubbed line is now shown as a difference from the board: a piece that ends where it stands
+stays solid with no
 phantom; a piece that leaves its square fades to a faint ghost there (18 %); a captured piece
 fades to a crimson-lit ghost (55 %) over a crimson ring; and only the pieces that land somewhere
 new appear, as holograms rimmed in cyan. Holograms glide out from the squares their pieces leave,
@@ -1978,9 +1987,9 @@ per-piece transparent copies of the piece materials with the same shading hooks,
 materials are never touched, and the one-time shader compile still happens in a warm-up frame on
 the way into Analyze. The vectors step aside while a line is previewed, since they describe the
 root position's first moves. The phantom chip's legend says what each look means. This revises
-MONOLITH ruling 7 (phantoms at 90 % over current pieces at 30 %) at the owner's direction.
+MONOLITH ruling 7 (phantoms at 90 % over current pieces at 30 %).
 
-**The version chip by Ctrl K.** The owner found the label beside the title odd; it is now a rounded
+**The version chip by Ctrl K.** The label beside the title read oddly; it is now a rounded
 chip in the app bar beside the palette button, in both worlds, and on phones a line under the
 title.
 
@@ -1991,7 +2000,7 @@ with the least telling readouts set aside one by one (GPU name, heap, sensors, h
 loosens only with 24 px to spare, so a number at the boundary cannot make it flicker, and if even
 the tightest fit is too wide it scrolls under the wheel with a fade marking the clipped edge.
 
-**The move list as a docked sheet.** The owner noted the move list looked out of place under the
+**The move list as a docked sheet.** The move list looked out of place under the
 panel's scrollbar. The panel and the list now use slim scrollbars with a stable gutter, and the
 list sits under a soft lift with its drag grip at the top edge, so it reads as a sheet docked to
 the panel. Section sub-headings keep a readable width and wrap to their own line before shrinking
@@ -2002,13 +2011,14 @@ Checked: unit checks pass; headless Chromium covered the dock through a search (
 height held as lines arrived; its one change is the MONOLITH footer appearing with the world
 switch), the hold (a marked chip survived five engine updates while hovered and was replaced
 after leaving), all four handles by mouse and the dock's also by keyboard and double-click reset
-(the 3D view re-rendered at its new size), the difference view (ghost kinds, a capture, and holograms gliding between chips
+(the 3D view re-rendered at its new size), the difference view (ghost kinds, a capture, and
+holograms gliding between chips
 with closest-pair matching), the footer at 2000, 1600, 1280 and 1000 px (compact at 2000; at 1000
 it scrolls), and phone widths with no overflow and the handles hidden.
 
 ## 2.1.1 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-On the owner's request ("add the current version number somewhere in the interface … so I can always
+On request ("add the current version number somewhere in the interface … so I can always
 know if I am behind or not when we iterate"), the page shows which release it is. A quiet label
 beside the title reads `v2.1.1` in both worlds; on phones it drops under the title as a line of
 its own, so the app bar loses no width. It is a label, not a control, and its tooltip says that
@@ -2021,7 +2031,7 @@ Version and Date; the header now says so under Other Important Information, so a
 both. The 1.3.2 entry rolls out of the page header into this file's history, which already
 carries it.
 
-The check that prompted the request was real: the copy in the owner's project folder was still
+The check that prompted the request was real: the copy in the project folder was still
 2.0.0 (the artifact download of 10/15, untouched; a line-by-line comparison found only this
 release line's own changes). It is replaced by this release, wrapped in the same standalone page
 shell as the download, with the matching CHANGELOG.md, MONOLITH_HYBRID.md and engine/README.md.
@@ -2037,10 +2047,10 @@ the same release, and the header's Version and Date equal `APP_VERSION` and `APP
 
 ## 2.1.0 (10/15/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner's first play-testing round on the 2.0 hybrid, run from his desktop copy. Every item below
-is one of his reports or requests, fixed where it started rather than where it showed.
+The first play-testing round on the 2.0 hybrid, run from a desktop copy. Every item below
+is one of its reports or requests, fixed where it started rather than where it showed.
 
-**Stockfish 19 from disk, and labels that tell the truth.** The owner's screenshots showed the
+**Stockfish 19 from disk, and labels that tell the truth.** Screenshots showed the
 Analyze card reading "Stockfish 10 · asm.js build" under a header that said Stockfish 19. Opened
 straight from a file, Edge will not start a Worker from a file URL, so the page had fallen back to
 Stockfish 10, which has no UCI_Elo, no WDL ("WDL not reported") and a hash fixed at 16 MB. So
@@ -2071,7 +2081,7 @@ shader program (a compile the first time). Leaving a chip now only schedules the
 the pieces fade by opacity alone, flipping `transparent` once per preview session; and one
 invisible warm-up frame compiles those programs on the way into Analyze. The phantoms'
 scanlines fade out where they would be finer than a pixel, so distant phantoms no longer shimmer.
-A newer report of a move in one MultiPV slot also drops a stale copy in another slot (the owner's
+A newer report of a move in one MultiPV slot also drops a stale copy in another slot (a
 screenshot showed e3 as both line 2 and line 3).
 
 **X-Ray.** The ring floated at mid-piece height, 0.66 wide: under perspective it slid off its
@@ -2080,7 +2090,7 @@ lies on the board around the piece's base, inside the square (radius 0.43), with
 ending at it. Its chip is see-through and sits beside the square's on-screen footprint, on
 whichever side has room, never over it.
 
-**Heartbeat with a slot for every move.** On the owner's suggestion the Crucible heartbeat gains a
+**Heartbeat with a slot for every move.** The Crucible heartbeat gains a
 move rail: one slot per ply, White's moves in the upper lane and Black's in the lower, book moves
 plain, engine moves shaded by how far the evaluation moved at that ply (quiet, notable from
 0.30, sharp from 1.00, severe from 3.00), the anomaly's cause slot crimson with its neighbours
@@ -2088,7 +2098,7 @@ outlined. Each scored ply is a node on the trace. Hovering a slot reads its move
 and swing; click, drag and the arrow keys still go there, and the canvas is a proper slider for
 assistive technology.
 
-**Play on any board.** The owner's ruling: every board in every mode can be played on, behind a
+**Play on any board.** Every board in every mode can be played on, behind a
 toggle. Settings gains Move pieces on any board (on by default). A board the game rules leave
 read-only (a Crucible game, an earlier move under review, a finished game) takes moves into a
 scratch line, with the moves, Undo and Back on a chip. The line never touches the game or the
@@ -2112,13 +2122,13 @@ rebuilt once), X-Ray placement, the heartbeat hover and click, exploration in Cr
 review (the game and the record unchanged, Analyze following, Back restoring), the file:// load
 (Stockfish 19 from unpkg) and a forced Stockfish 10 fallback (labels, hash cap, approximated
 levels, disabled UCI_Elo). SwiftShader does not reproduce ANGLE's NaN, so the speck fix rests
-on the shader change itself until it is seen on the owner's GPU.
+on the shader change itself until it is seen on a real GPU.
 
 ## 2.0.0 (10/15/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-On the owner's request ("take the MONOLITH concept and bake it into our 3d chess game and turn it
+On request ("take the MONOLITH concept and bake it into our 3d chess game and turn it
 into a hybrid app"), the page becomes two worlds on one board. The Gothic cathedral keeps the
-game. MONOLITH, built from the owner's three v1.1 plates and their recorded Stockfish 19 data,
+game. MONOLITH, built from the three v1.1 plates and their recorded Stockfish 19 data,
 becomes the instrument: Analyze is rebuilt around it and a new Crucible destination runs real
 engine matches. The plates were reference only, so the layers are re-made in 3D with ray-traced
 and post-processed light rather than copied as flat graphics. MONOLITH_HYBRID.md records what
@@ -2198,7 +2208,7 @@ worlds; no page errors.
 
 ## 1.3.2 (10/14/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-On the owner's request, the candidate lines in Analyze are coloured by strength. Each line is
+The candidate lines in Analyze are coloured by strength. Each line is
 graded by how much it gives up against the engine's top line, in centipawns from the mover's
 side, so equally strong moves share a grade rather than being told apart by rank alone:
 
@@ -2219,7 +2229,7 @@ where Nxh4 graded Best and the alternatives graded Mistake, with no page errors.
 
 ## 1.3.1 (10/14/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner spotted the king in the "Your move" avatar sitting small and off-centre in its circle.
+The king in the "Your move" avatar sat small and off-centre in its circle.
 The avatars used the ♔ and ♚ text glyphs, and where those land depends on whichever font the
 system substitutes for chess symbols, since the page's own fonts don't include them. Every
 avatar (the turn banner, both player cards and the side choice in New game) now shows a drawn
@@ -2229,7 +2239,7 @@ headless Chromium, the icon sits within 0.01 px of each circle's centre.
 
 ## 1.3.0 (10/14/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-The owner pointed out that a won game ended with no ceremony at all. This release builds out the
+A won game ended with no ceremony at all. This release builds out the
 animation layer on the existing tween, shatter and lighting systems.
 
 - **Game start.** Pieces drop onto their squares with a small bounce, centre ranks first. Moves
@@ -2260,7 +2270,7 @@ animation layer on the existing tween, shatter and lighting systems.
     legal targets is nearest the cursor on screen, within one square's width.
   - Clicks made right after the pieces were rebuilt (undo, review, new game) could miss them until
     the next frame rendered. The click test now refreshes the pieces' positions itself.
-- **Tooling.** Added `tools/calibrate.js`, a command-line calibrator the owner can run for large
+- **Tooling.** Added `tools/calibrate.js`, a command-line calibrator to run for large
   batches. It plays the page's levels against Stockfish's UCI_Elo anchors, or against each other,
   and writes CSV and optional PGN.
 - **Checked by:** a headless Chromium run of the drop-in, Fool's mate (the king toppled, then
@@ -2270,7 +2280,7 @@ animation layer on the existing tween, shatter and lighting systems.
 
 ## 1.2.2 (10/14/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-On the owner's request, the computer's strength can be set at any point in a game, not only in
+The computer's strength can be set at any point in a game, not only in
 the New game form. A Computer strength slider in the Play panel shows the level's name and
 description. A change takes effect from Stockfish's next move, and the player card, the game
 summary and the next New game form all follow it. The page also hides `[hidden]` elements with
@@ -2280,25 +2290,25 @@ no page errors.
 
 ## 1.2.1 (10/14/2026) [dendogg + Anthropic - Claude Opus 5.5]
 
-Corrections from the owner's play-testing against the computer.
+Corrections from play-testing against the computer.
 
-- **Levels.** The owner found the computer unbeatable at Club. Measured, Stockfish 19's Skill Level
+- **Levels.** The computer was unbeatable at Club. Measured, Stockfish 19's Skill Level
   setting barely weakens it at short searches: from Skill 2 up it took a hanging queen 20 times
   out of 20. Levels 1 to 5 now choose the move in the page. Stockfish reports its top lines, the
   page prefers better lines with a falloff set per level, and at a per-level rate it plays a
   random legal move instead. Levels 6 and 7 use Stockfish's calibrated `UCI_Elo` limiter (2000
   and 2500), and level 8 is unrestricted. Re-measured on the same position: Novice took the
   queen 10 times out of 16, Beginner 14, Casual 13, and Club and above every time.
-- **Move history and repetition.** The owner's game showed the computer's king shuffling Kc2-Kb1.
+- **Move history and repetition.** A game showed the computer's king shuffling Kc2-Kb1.
   The engine had been sent only the current position, so it could not see repetitions, and the
   game had no threefold rule. The engine now receives the start position plus every move, and a
   third occurrence of a position (same placement, side to move, castling rights and live en
   passant) ends the game as a draw.
-- **Hint.** On the owner's direction: the square outline now marks the square the hint arrow
+- **Hint.** The square outline now marks the square the hint arrow
   points to, replacing the blue ring there. The click-through outline is gone, so the hint
   outline is the only square outline on the board. The sentence restating the hint is removed,
   and the button now toggles: Hint, Thinking…, Hide hint.
-- **Tips.** The owner asked for coaching text to show once or be switchable. Settings has a Tips
+- **Tips.** Coaching text can show once or be switched. Settings has a Tips
   control: Until used (the default) hides each tip once the player has done what it describes,
   Always keeps them, and Off hides them. Status text such as check, thinking and review always
   shows. The tips are the start chip, the panel introductions, "Select a piece…", the castling
@@ -2310,39 +2320,39 @@ Corrections from the owner's play-testing against the computer.
 
 ## 1.2.0 (10/14/2026) [dendogg + Anthropic - Claude Fable 5.1; Anthropic - Claude Opus 5.5]
 
-Interface rebuilt to the owner's brief for a more sophisticated layout that is easy to
-extend, together with a run of corrections from his play-testing.
+Interface rebuilt to a brief for a more sophisticated layout that is easy to
+extend, together with a run of corrections from play-testing.
 
 - **Layout.** A navigation rail with Play, Analyze, Position and Settings (a bottom
   bar on phones), the stage with a player card at each end of the board, and a move
   list that stays present under every tab. Each panel registers an `onRender()`
   callback against one shared context, so a new feature is one `NAV` entry, one
   `<section class="pane">` and one callback.
-- **Choosing a side.** The owner found "Play marble / Play obsidian" unclear and
+- **Choosing a side.** "Play marble / Play obsidian" was unclear and
   disjointed. It is now a New game setup: opponent (Computer, or Friend on the same
   screen), your pieces (Marble moves first, Obsidian, or Random), and eight named
   difficulty levels with a one-line description each. The player cards show who
   plays which side for the whole game.
-- **Orientation.** On the owner's observation that no board app rotates every move,
+- **Orientation.** Since no board app rotates every move,
   Follow turn is removed. Your side is at the bottom from the start of the game and
   only moves on Flip board or a manual orbit.
-- **Random side.** On the owner's request: a die tumbles in the Random card when you
+- **Random side.** A die tumbles in the Random card when you
   press Start game; odd gives marble, even gives obsidian.
-- **Engine.** The owner corrected the version: Stockfish 19 is current (released
+- **Engine.** The version is corrected: Stockfish 19 is current (released
   09/05/2026), not 10. The page now runs the Stockfish 19 lite single-threaded
   WebAssembly build, vendored under `engine/` (see `engine/README.md`), and falls
   back to the Stockfish 10 asm.js build from cdnjs if WebAssembly cannot run.
-- **Calculate moves.** The owner's feature: a MultiPV search for one to five candidate
+- **Calculate moves.** A MultiPV search for one to five candidate
   moves, listed with scores and lines and drawn as ranked blue arrows. Selecting a
   line isolates its arrow, and Play makes that move on your turn.
-- **Hint.** To the owner's spec: an amber arrow from the suggested piece to its
+- **Hint.** An amber arrow from the suggested piece to its
   square, with a soft pulse.
-- **Castling.** The owner reported it as missing. The rules engine already generated
+- **Castling.** It seemed to be missing. The rules engine already generated
   castling (perft-verified), but the interface hid it. When the king is selected
   there are now blue lanes from king to rook, rings on the target square and on the
   rook, and a chip naming the squares. Clicking the rook castles, as does typing
   O-O or O-O-O. King and rook move together, with the rook hopping over the king.
-- **Click-through.** The owner found that at low camera angles a lifted piece blocks
+- **Click-through.** At low camera angles a lifted piece blocked
   the square in front of it. With a piece selected, a click now goes to the nearest
   legal destination along the line of sight, passing through the lifted piece and
   through opponent pieces, while your other pieces still catch the click so you can
@@ -2350,7 +2360,7 @@ extend, together with a run of corrections from his play-testing.
   not the square boxes, so a shallow angle can't report the square behind. A hover
   outline shows where a click will land, and the cursor turns into a pointer only
   where a click does something.
-- **Contrast.** Following the owner's note on contrast, legal-move dots are larger and
+- **Contrast.** Legal-move dots are larger and
   brighter with a dark halo, capture rings are thicker, and the board takes only a
   trace of the environment reflection that had been washing the squares toward grey.
   Selecting a piece lifts it with a small overshoot, sends a pulse ring across its
@@ -2367,14 +2377,14 @@ extend, together with a run of corrections from his play-testing.
 
 ## 1.1.1 (10/14/2026) [dendogg + Anthropic - Claude Fable 5.1]
 
-Camera orbit moved to the middle mouse button on the owner's direction. Left click only
+Camera orbit moved to the middle mouse button. Left click only
 selects now, so picking a square no longer starts a stray orbit. The browser's
 middle-click autoscroll is suppressed over the board. On touch, one finger orbits,
 a tap selects and a pinch zooms.
 
 ## 1.1.0 (10/14/2026) [dendogg + Anthropic - Claude Fable 5.1]
 
-FEN support on the owner's direction. A validating parser checks for eight ranks, one
+FEN support. A validating parser checks for eight ranks, one
 king per side, no pawns on the end ranks, and the side not on move not being in
 check. Castling or en passant fields that don't fit the board are dropped rather
 than rejected. A Position field mirrors the board, with Copy and Load. Tested
@@ -2382,10 +2392,10 @@ against a dozen valid and invalid strings.
 
 ## 1.0.0 (10/14/2026) [dendogg + Anthropic - Claude Fable 5.1]
 
-First playable build to the owner's brief: a full 32-piece game on a 64-square board, a
+First playable build to a brief: a full 32-piece game on a 64-square board, a
 Gothic cathedral set, marble and obsidian pieces with idle, move, attack and shatter
-animations, and a single-level Material UI. Stockfish was added mid-build at
-the owner's request, as the Stockfish 10 asm.js build from cdnjs, for play against the
+animations, and a single-level Material UI. Stockfish was added mid-build,
+as the Stockfish 10 asm.js build from cdnjs, for play against the
 computer, analysis, hints and review. The rules engine was verified by perft (start
 position to depth 4, Kiwipete to depth 3, and the en passant and promotion test
 position to depth 4, all matching the reference counts).
@@ -2401,462 +2411,462 @@ word, under the file they came from.
 - 1.5.2 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.15.0.
 - 1.5.1 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.14.0.
 - 1.5.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.13.0,
-  under the name the owner chose, MONOLITH, which the version chip and About now show. The
+  under the name MONOLITH, which the version chip and About now show. The
   preferences move to monolith-prefs-v2: a copy saved under wizards-chess-prefs-v2 is written there
   on first load, then removed, so nothing is lost.
 - 1.4.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.12.0. From
-  the release audit the owner asked for: every saved preference is repaired on load (a damaged level
+  the release audit: every saved preference is repaired on load (a damaged level
   or side used to stop the page in its first render), and panelScroller() names the
   panel's scroller.
 - 1.3.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.11.0.
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.10.0, and
-  the graphics preference takes the owner's five levels: a saved Balanced becomes Medium and a saved
+  the graphics preference takes the five levels: a saved Balanced becomes Medium and a saved
   Low becomes Minimal, which draw exactly as those did.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.9.0, and
-  the preferences keep the MONOLITH pillar style (prefs.pillars) the owner's Blender models
+  the preferences keep the MONOLITH pillar style (prefs.pillars) the Blender models
   came with.
 - 1.0.3 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.8.0.
 - 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.7.0.
 - 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The release on screen is 2.6.0.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/palette.js`
 
 - 1.3.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — :quality ultra, high, medium, low
-  and minimal, for the owner's five graphics levels, with auto; :quality balanced is now medium.
+  and minimal, for the five graphics levels, with auto; :quality balanced is now medium.
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — :pillars monoliths, classic and
-  modern choose MONOLITH's pillars from the owner's Blender models.
+  modern choose MONOLITH's pillars from the Blender models.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — :fen opens the Position tab's Set up
-  view, and :fen with a FEN plays it from there, for the redesigned tab the owner asked for.
+  view, and :fen with a FEN plays it from there, for the redesigned tab.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/panels.js`
 
-- 1.5.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: the move list, the Coach's notes and the candidates are rebuilt only when what they
+- 1.5.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  the move list, the Coach's notes and the candidates are rebuilt only when what they
   show changes, so a click or the focus inside them survives a render; on phones the panel no longer
   jumps to the move list on every render; the strength slider is hidden in a study;
   and Start game waits for the engine in a game against the computer.
-- 1.4.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Settings → Graphics draws the owner's
+- 1.4.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Settings → Graphics draws the
   graphics meter (js/ui/gfx-meter.js) in place of the bar ladder, its needle on the level in use.
-- 1.3.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Settings → Graphics for the owner's
+- 1.3.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Settings → Graphics for the
   tiered levels: the Automatic switch, the five-level ladder, what the level in use draws, and the
   Fine-tune rows, each showing the value in use or why it cannot change.
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Settings shows the MONOLITH pillar
-  style, with what each one is and whether the owner's models have loaded.
+  style, with what each one is and whether the models have loaded.
 - 1.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Before a game the match strip shows
   the game Start game will begin (players from the Play tab's choices, "Game: Not started"),
-  replacing "Play, New game / Next, Choose and start", which the owner found out of place; only a
+  replacing "Play, New game / Next, Choose and start", which looked out of place; only a
   number takes the larger size.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The FEN box's sync with the board
   moved to js/ui/position.js, which now keeps the box and its board editor together; the study state
   comes from js/ui/studies.js.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/splitters.js`
 
 - 1.2.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The level buttons it wires are now
-  the cells of the owner's graphics meter.
+  the cells of the graphics meter.
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Wires Settings → Graphics for
-  the owner's tiered levels: the Automatic switch, the level ladder and the Fine-tune rows.
+  the tiered levels: the Automatic switch, the level ladder and the Fine-tune rows.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Wires Settings' MONOLITH pillars
-  choice, beside the world and graphics choices, for the owner's Blender models.
+  choice, beside the world and graphics choices, for the Blender models.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/scene/worlds.js`
 
-- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: the veil of a world change clears smoothly over its second half and starts from where
+- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  the veil of a world change clears smoothly over its second half and starts from where
   an interrupted change left it (it held dark, then snapped clear); worldSettled() says when a
   change has finished; and a change warms the preview shaders again.
 - 1.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Reads the graphics level from
-  js/scene/quality.js, the new home of the owner's tiered levels; the mirror floor shows wherever
+  js/scene/quality.js, the new home of the tiered levels; the mirror floor shows wherever
   the level's reflections are on.
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner found hot spots on
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Hot spots on
   MONOLITH's board: its key light now spreads evenly, its squares are a touch more satin, its haze
   is lighter and only what shines past white blooms; the wash on the monoliths follows the world.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/scene/sets.js`
 
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The pillar places are shared
-  (monoSlots) so the owner's Blender models can stand on them (js/scene/pillars.js), the built
+  (monoSlots) so the Blender models can stand on them (js/scene/pillars.js), the built
   pillars kept as the fallback; the lancet mullions face the nave only, so a camera out past the
   aisle walls no longer sees them float as thin bars.
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The owner found MONOLITH's board
-  glaring from low angles and its pillars flat: the rim lights now sit high and narrow, the
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — MONOLITH's board
+  glared from low angles and its pillars looked flat: the rim lights now sit high and narrow, the
   monoliths are built (base, body, raised face, cap) and a wash light reads them solid.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/position.css`
 
-- 2.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a feature chip's name is cut short with an ellipsis in a narrow column, and a [hidden]
+- 2.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a feature chip's name is cut short with an ellipsis in a narrow column, and a [hidden]
   rule the base rule already covers is gone.
-- 2.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The pieces take the owner's house set
-  and its two woods (boxwood White, ebony Black); the cathedral's diagram squares are the ones he
-  drew the set on.
+- 2.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The pieces take the house set
+  and its two woods (boxwood White, ebony Black); the cathedral's diagram squares are the ones
+  the set was drawn on.
 - 2.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Rewritten for the redesigned Position
-  tab the owner asked for: the view switch, board diagrams with their own palette per world, study
+  tab: the view switch, board diagrams with their own palette per world, study
   cards and progress rings, the goal tracks, the drawn board reading, the board editor and the
   colour-coded FEN.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/layout.css`
 
 - 1.5.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The loading screen slowed down as
-  the owner asked, every length scaled by --bt for the saved Animation speed, with the loading meter
+  asked, every length scaled by --bt for the saved Animation speed, with the loading meter
   (a recessed rail, a segment for each step, a sheen on the step under way and a flash as each
   comes in) and the tip card (raised off the stage, a chip for its kind, key caps), styled for both
   worlds; the bar is gone.
 - 1.4.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The loading screen animated, as
-  the owner asked: the M written square by square, the pieces set down in turn, a glint, then the
+  asked: the M written square by square, the pieces set down in turn, a glint, then the
   lift, timed by class and by two marker animations (see the section). The graphics meter follows
-  his version 1.2 drawing: the needle turns about the hub, which carries the Automatic mark; the
+  version 1.2 of its drawing: the needle turns about the hub, which carries the Automatic mark; the
   ribbon is gone, and the chosen cell sits above its neighbours, since the cells now meet.
-- 1.3.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The loading screen the owner asked
-  for, around his emblem: on the stage colour of the world the page opens in, with the board
+- 1.3.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — The loading screen,
+  around the emblem: on the stage colour of the world the page opens in, with the board
   diagrams' squares and woods, the name in Michroma and a sweeping bar that stands still under
   reduced motion.
 - 1.2.2 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — Renamed with the project: Wizard's
-  Chess is now MONOLITH, the name the owner chose, and this header names the page by its file in the
+  Chess is now MONOLITH, and this header names the page by its file in the
   repository, index.html.
-- 1.2.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: rules for classes no page uses (.stage-layer, .actions-grid, .divider) and [hidden]
+- 1.2.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  rules for classes no page uses (.stage-layer, .actions-grid, .divider) and [hidden]
   rules the base rule in css/tokens.css already covers are gone.
-- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The graphics meter from the owner's
+- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The graphics meter from the drawn
   concept replaces the bar ladder: five back-rank cells on a half-dial, a needle and a pawn hub.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The graphics level ladder and the
-  Fine-tune rows, for the owner's tiered graphics levels in Settings.
+  Fine-tune rows, for the tiered graphics levels in Settings.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/play.css`
 
-- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: rules for classes no page uses (.card-rule, .card-sub) and [hidden] rules the base rule
+- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  rules for classes no page uses (.card-rule, .card-sub) and [hidden] rules the base rule
   in css/tokens.css already covers are gone.
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The match strip, which the owner
-  found disjointed before a game: only a number takes the larger size, and a side the die will pick
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The match strip, which looked
+  disjointed before a game: only a number takes the larger size, and a side the die will pick
   shows half marble, half obsidian.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/app/loop.js`
 
 - 1.0.3 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — Renamed with the project: Wizard's
-  Chess is now MONOLITH, the name the owner chose.
-- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: the preview shaders are warmed once a world change has settled, in the world they will
+  Chess is now MONOLITH.
+- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  the preview shaders are warmed once a world change has settled, in the world they will
   be drawn in, and the check pulse works out a position's check once rather than every frame.
 - 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Frame times go to
-  js/scene/quality.js, where Automatic now raises as well as lowers the owner's graphics levels.
+  js/scene/quality.js, where Automatic now raises as well as lowers the graphics levels.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/data/grimoire.js`
 
 - 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Graphics tiers is now
-  Graphics levels: the owner's five levels, Automatic and Fine-tune
+  Graphics levels: the five levels, Automatic and Fine-tune
   (Balanced kept as a name to search by).
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Where each term appears on the
   Position tab, for its new Read, Set up and Studies views; the FEN entry describes the board editor
   and Play this position.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: the
-  grimoire-data script block of wizards-chess.html 2.4.0 when the owner asked for a proper
+  grimoire-data script block of wizards-chess.html 2.4.0 for a proper
   separation of concerns.
 
 ### `js/game/flow.js`
 
-- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a die roll, a resignation or an Explore move that finishes after the game has moved on
+- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a die roll, a resignation or an Explore move that finishes after the game has moved on
   leaves it alone; a new game, a view change and Explore's undo close an open promotion chooser;
   clearing the fragments moved to js/scene/board.js.
 - 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The study state comes from
   js/ui/studies.js; startGame() no longer redraws the studies library itself, since the Position
   tab redraws it from render().
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/game/play.js`
 
-- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a move, or the computer's reply, that finishes after an undo, a new game or a board
+- 1.0.2 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a move, or the computer's reply, that finishes after an undo, a new game or a board
   change no longer lands in the new position, and the promotion chooser belongs to the position
   it was opened for.
 - 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — studyAfterMove() and studyScripted()
   come from js/ui/studies.js, where the study engine moved with the Position redesign.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/scene/post.js`
 
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — For the owner's tiered graphics
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — For the tiered graphics
   levels: the pipeline is built from the level's settings (bloom and shadows can each be off, the
   light at three resolutions), and the frame-time watch moved to js/scene/quality.js, which this
   file now starts.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/scene/quality.js`
 
-- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, for the owner's
-  request for a more realistic, logical, tiered graphics system: five levels, each adding one set of
+- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, for a
+  more realistic, logical, tiered graphics system: five levels, each adding one set of
   features to the one below; seven settings to fine-tune; and Automatic, which reads the GPU and
   moves the level with the frame rate.
 
 ### `js/scene/renderer.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/diagram.js`
 
-- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, for the Position tab
-  the owner asked to be more visual than a stack of text: flat board diagrams with a piece set of
+- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, for a Position tab
+  more visual than a stack of text: flat board diagrams with a piece set of
   their own.
 
 ### `js/ui/grimoire.js`
 
-- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: the Grimoire draws at boot (a reload onto it showed an empty index), keeps its place
+- 1.2.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  the Grimoire draws at boot (a reload onto it showed an empty index), keeps its place
   and focus on phones and after Back, lists its terms as list items holding buttons,
   and ignores a damaged saved category.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — A Position term's Go to button opens
   the view its where names first (Read, Set up or Studies).
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/nav.js`
 
-- 1.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: changing destinations closes an open promotion chooser.
+- 1.1.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  changing destinations closes an open promotion chooser.
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — setQualityPref() moved to
-  js/scene/quality.js with the rest of the owner's tiered graphics levels.
+  js/scene/quality.js with the rest of the tiered graphics levels.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/position.js`
 
-- 2.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The tab redesigned after the owner
-  found it awkward, "a stack of text blocks": three views (Studies, Read, Set up) behind one switch
+- 2.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The tab redesigned, since it was
+  awkward, "a stack of text blocks": three views (Studies, Read, Set up) behind one switch
   that follows what you do; studies as diagram cards with progress rings and an Up next pick; the
   board read as bars, piece rows and a structure map; a click-to-place board editor tied both ways
   to a colour-coded FEN. The study engine moved to js/ui/studies.js; the FEN wiring came here from
   js/ui/controls.js and js/ui/panels.js.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/telemetry.js`
 
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — With the owner's tiered graphics
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — With the tiered graphics
   levels: RENDER names the level (with Auto when Automatic chose it), and GPU shows the cleaned-up
   name the levels detect from ("Intel Iris Xe Graphics", not "Intel").
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/main.js`
 
 - 1.0.2 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — Renamed with the project: Wizard's
-  Chess is now MONOLITH, the name the owner chose, and this header names the page by its file in the
+  Chess is now MONOLITH, and this header names the page by its file in the
   repository, index.html.
 - 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — Boot step 22 is the redesigned
   Position tab: its views, board editor and renderer.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, written for the
-  separation of concerns the owner asked for: the page's one boot sequence, as a list of
+  separation of concerns asked for: the page's one boot sequence, as a list of
   module inits.
 
 ### `js/ui/gfx-meter.js`
 
-- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, built from the owner's
+- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, built from the
   concept drawing for Settings → Graphics
   (graphics-meter-design-concept-rough-draft-needs-tuning.svg): a half-dial of five cells carrying
   the back rank, rook to king, and a needle from a pawn hub.
 
 ### `js/scene/pillars.js`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a model that failed to load is fetched again the next time its style is chosen.
-- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release: the owner's Blender
-  pillars (three monoliths, six columns) take the place of the built ones in MONOLITH, as he asked,
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a model that failed to load is fetched again the next time its style is chosen.
+- 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release: the Blender
+  pillars (three monoliths, six columns) take the place of the built ones in MONOLITH,
   in three styles to choose from in Settings.
 
 ### `js/game/engine.js`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: an engine that stops working after it has started answers its pending search, restarts
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  an engine that stops working after it has started answers its pending search, restarts
   once and then reports the failure, instead of leaving searches waiting; a terminated engine starts
   nothing more.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/monolith.css`
 
 - 1.0.2 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — Renamed with the project: Wizard's
-  Chess is now MONOLITH, the name the owner chose, and this header names the page by its file in the
+  Chess is now MONOLITH, and this header names the page by its file in the
   repository, index.html.
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a rule for a class no page uses (.ref-card) is gone.
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a rule for a class no page uses (.ref-card) is gone.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/grimoire.css`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a selector for a class no page uses (.gr-cat-dot) and [hidden] rules the base rule in
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a selector for a class no page uses (.gr-cat-dot) and [hidden] rules the base rule in
   css/tokens.css already covers are gone.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/terms.css`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a [hidden] rule the base rule in css/tokens.css already covers is gone.
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a [hidden] rule the base rule in css/tokens.css already covers is gone.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/workspace.css`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a [hidden] rule the base rule in css/tokens.css already covers is gone.
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a [hidden] rule the base rule in css/tokens.css already covers is gone.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/xray.css`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/analyze-view.js`
 
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: the X-Ray readout reads no layout in the frame loop and works nothing out until the
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  the X-Ray readout reads no layout in the frame loop and works nothing out until the
   view changes; the engine lines are list items holding buttons; the fork walk marks line 1 only
   where it still follows the walk's trunk; and fitCanvas() keeps a canvas within what every browser
   can allocate, so a long run's Hive still draws.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/analyze.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/controls.js`
 
 - 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — The Position tab's handlers
   (the FEN box, Load, Copy, the study card and the library) moved to js/ui/position.js with the
-  tab's redesign, after the owner found the tab awkward.
+  tab's redesign, since the tab was awkward.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/crucible-view.js`
 
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a run stopped at its limit says why, and the run note explains the book and the limits.
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a run stopped at its limit says why, and the run note explains the book and the limits.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/crucible.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/studies.js`
 
 - 1.0.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release: the study engine
-  moved out of js/ui/position.js when the owner asked for a clearer, more visual Position tab, so
+  moved out of js/ui/position.js for a clearer, more visual Position tab, so
   the views and the rules of a study live apart. Adds the study order (Up next) and the progress
   counts the new views draw.
 
 ### `js/game/ceremony.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/app/snapshot.js`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: a hot-update snapshot whose game record has a shape this version does not read
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  a hot-update snapshot whose game record has a shape this version does not read
   is set aside whole.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/coach/notes.js`
 
-- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: asking for a hint while one is being worked out no longer cancels both; coachQueued()
+- 1.0.1 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  asking for a hint while one is being worked out no longer cancels both; coachQueued()
   lets a study wait its turn behind the Coach's reading.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/core/monolith.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/data/studies.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: the
-  studies script block of wizards-chess.html 2.4.0 when the owner asked for a proper separation of
+  studies script block of wizards-chess.html 2.4.0 for a proper separation of
   concerns.
 
 ### `js/scene/board.js`
 
-- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit the owner
-  asked for: boardGen counts each rebuild of the pieces, so a move still animating
+- 1.1.0 (10/23/2026) [dendogg + Anthropic - Claude Opus 5.5] — From the release audit:
+  boardGen counts each rebuild of the pieces, so a move still animating
   leaves a new board alone; fragments keep their piece's shading, share one fading copy per capture
   and shrink at the same speed at any frame rate; and clearFragments() lives here
   and frees what it clears.
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/scene/materials.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/coach.css`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/crucible.css`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/media.css`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `css/tokens.css`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/app/state.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 ### `js/ui/boot-screen.js`
 
 - 1.0.0 (10/24/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release, for the
-  loading screen the owner asked for around his emblem: the screen the page opens on stays until the
+  loading screen around the emblem: the screen the page opens on stays until the
   3D board has drawn its first frame, then fades out.
 
 ### `js/ui/snackbar.js`
 
 - 1.0.0 (10/22/2026) [dendogg + Anthropic - Claude Opus 5.5] — First release as its own file: split
-  out of wizards-chess.html 2.4.0 when the owner asked for a proper separation of concerns.
+  out of wizards-chess.html 2.4.0 for a proper separation of concerns.
 
 <!-- ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once! -->

@@ -6,7 +6,7 @@
     - File Name: build_piece_concepts.py
     - Relative Path: assets/generator/build_piece_concepts.py
     - Artifact Type: python
-    - Version: 1.0.1
+    - Version: 1.0.2
     - Date: 12/10/2026
     - Update: Thursday, December 10, 2026
     - Author: Dennis 'dendogg' Smaltz
@@ -14,9 +14,11 @@
     - Signature: ︻デ═─── ✦ ✦ ✦ | Aim Twice, Shoot Once!
 
 ✒ Changelog:
+    - 1.0.2 (12/10/2026) — The first entry it writes says what changed with
+      no stand-in for a person.
     - 1.0.1 (12/10/2026) [dendogg + Anthropic - Claude Opus 5.5] — The
-      descriptions, notes, messages and first entry it writes name the owner as
-      the owner, as do its header and palette comment.
+      descriptions, notes, messages and first entry it writes carry no
+      personal name, and nor do its header and palette comment.
     - 1.0.0 (11/07/2026) [dendogg + Anthropic - Claude Opus 5.5] — First
       version, written when Dennis asked for the rest of the tall concept
       set after drawing the castle and the pawn himself: it draws the
@@ -996,8 +998,8 @@ def build_document(pc: Piece) -> str:
             "Part of the tall set for Inkscape and Blender; the 2D board set is a separate cut",
         ],
         keywords=meta["keywords"], width=W, height=H,
-        changelog=[f"{VERSION} ({DATE_MDY}) [dendogg + {AI_ACK}] — First version, drawn when the owner "
-                   f"asked for the rest of the tall set after his castle and pawn: the {pc.name} "
+        changelog=[f"{VERSION} ({DATE_MDY}) [dendogg + {AI_ACK}] — First version, drawn "
+                   f"as the rest of the tall set after the castle and pawn: the {pc.name} "
                    "in the castle's grammar, on its plinth, at its scale."],
         id_convention=ID_CONVENTION,
         source_note=("Seeded by assets/generator/build_piece_concepts.py. Once the owner takes the "
